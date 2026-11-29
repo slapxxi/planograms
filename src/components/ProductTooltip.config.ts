@@ -20,6 +20,9 @@ type ViewportBounds = {
 const GAP = 8
 const EDGE = 8
 const MAX_WIDTH = 320
+const COPY_COOLDOWN_MS = 5_000
+let lastCopiedName: string | null = null
+let lastCopiedAt = 0
 
 export function isDragScrollActive() {
   return document.documentElement.hasAttribute(DRAG_SCROLL_ACTIVE)
@@ -33,6 +36,16 @@ export function tooltipImages(product: Product) {
 }
 
 export function copyProductName(product: Product) {
+  const now = Date.now()
+  if (
+    product.name === lastCopiedName &&
+    now - lastCopiedAt < COPY_COOLDOWN_MS
+  ) {
+    return
+  }
+  lastCopiedName = product.name
+  lastCopiedAt = now
+
   const clipboard = navigator.clipboard
   if (!clipboard) {
     notifyCopy({ title: 'Не удалось скопировать' })

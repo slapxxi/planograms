@@ -9,6 +9,7 @@ import {
   useRecentQueriesState,
   useSearchPreview,
   useSearchState,
+  useSearchSubmission,
   useUrlStateSync,
 } from '~/App.hooks'
 import CellSizeSwitcher from '~/components/CellSizeSwitcher'
@@ -17,15 +18,26 @@ import HorizontalPlanogram from '~/components/HorizontalPlanogram'
 import SearchBar from '~/components/SearchBar'
 import ThemeSwitcher from '~/components/ThemeSwitcher'
 import { groups } from '~/data/planograms'
+import { useMediaQuery } from '~/hooks/useMediaQuery'
 import { DEFAULT_CELL_SIZE } from '~/lib/constants'
 import type { SearchResult } from '~/lib/search'
-import { findResultByName, searchProducts } from '~/lib/search'
+import {
+  findResultByName,
+  MOBILE_SEARCH_MEDIA_QUERY,
+  searchProducts,
+} from '~/lib/search'
 import { useTheme } from '~/theme'
 
 let App = () => {
   const { theme, setTheme } = useTheme()
   const [cellSize, setCellSize] = useCellSizeState()
   const [search, setSearch] = useSearchState()
+  const isMobileSearch = useMediaQuery(MOBILE_SEARCH_MEDIA_QUERY)
+  const {
+    reset: resetSubmission,
+    set: setSubmission,
+    submitted,
+  } = useSearchSubmission()
   const [resultsVisible, setResultsVisible] = useState(false)
   const [collapsedGroups, setCollapsedGroups] = useCollapsedGroupsState()
   const [views, setViews] = useGroupViewsState()
@@ -65,10 +77,13 @@ let App = () => {
     setCollapsedGroups,
   })
 
-  const activeNumber = hoveredNumber ?? selectedNumber
+  const previewEnabled = !isMobileSearch || submitted
+  const activeNumber = previewEnabled ? (hoveredNumber ?? selectedNumber) : null
   const searchMatchedNumbers =
     activeNumber === null
-      ? new Set(results.map((result) => result.number))
+      ? previewEnabled
+        ? new Set(results.map((result) => result.number))
+        : new Set<number>()
       : new Set([activeNumber])
   const matchedNumbers = new Set([
     ...searchMatchedNumbers,
@@ -89,6 +104,7 @@ let App = () => {
   }
 
   const handleQueryChange = (next: string) => {
+    resetSubmission()
     if (!next.trim()) {
       restorePreview()
       setSearch({ query: next, selectedNumber: null })
@@ -99,11 +115,12 @@ let App = () => {
     const topResult = searchProducts(groups, next)[0] ?? null
     setSearch({ query: next, selectedNumber: null })
     setResultsVisible(true)
-    handleQueryPreview(topResult)
+    if (!isMobileSearch) handleQueryPreview(topResult)
   }
 
   const handleUrlQueryChange = (next: string) => {
     clearPreview()
+    setSubmission(Boolean(next.trim()))
     setResultsVisible(Boolean(next.trim()))
   }
 
@@ -116,6 +133,7 @@ let App = () => {
   })
 
   const selectResult = (result: SearchResult, value = result.name) => {
+    setSubmission(true)
     commitPreview(result)
     setSearch({ query: value, selectedNumber: result.number })
     setResultsVisible(false)
@@ -126,6 +144,7 @@ let App = () => {
   const handleSelect = (result: SearchResult) => selectResult(result)
 
   const handleDone = () => {
+    setSubmission(true)
     setResultsVisible(false)
     const result = findResultByName(groups, query)
     if (result) {
@@ -138,7 +157,13 @@ let App = () => {
     if (firstResult) revealCell(firstResult)
   }
 
+  const handleResultHover = (result: SearchResult | null) => {
+    if (!previewEnabled) return
+    handleHoverChange(result)
+  }
+
   const handleRecentHover = (query: string) => {
+    if (!previewEnabled) return
     const result = findResultByName(groups, query)
     if (result) handleHoverChange(result)
   }
@@ -149,6 +174,7 @@ let App = () => {
   }
 
   const handleClearStorage = () => {
+    resetSubmission()
     restorePreview()
     clearManualSelection()
     setCellSize(DEFAULT_CELL_SIZE)
@@ -165,7 +191,7 @@ let App = () => {
         <div className="sticky top-0 z-30 bg-(--app-bg) pt-2 pb-2 md:pt-4">
           <SearchBar
             onDone={handleDone}
-            onHoverChange={handleHoverChange}
+            onHoverChange={handleResultHover}
             onQueryChange={handleQueryChange}
             onRecentHover={handleRecentHover}
             onRecentSelect={handleRecentSelect}
@@ -217,7 +243,7 @@ let App = () => {
           onViewChange={(id, view) =>
             setViews((current) => ({ ...current, [id]: view }))
           }
-          searching={query.trim().length > 0}
+          searching={previewEnabled && query.trim().length > 0}
           selectedNumber={activeNumber}
           views={views}
         />

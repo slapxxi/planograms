@@ -36,15 +36,11 @@ export function useTooltipPosition(options: PositionOptions) {
 
     updatePosition()
     window.addEventListener('resize', updatePosition)
-    window.addEventListener('scroll', updatePosition, true)
     window.visualViewport?.addEventListener('resize', updatePosition)
-    window.visualViewport?.addEventListener('scroll', updatePosition)
 
     return () => {
       window.removeEventListener('resize', updatePosition)
-      window.removeEventListener('scroll', updatePosition, true)
       window.visualViewport?.removeEventListener('resize', updatePosition)
-      window.visualViewport?.removeEventListener('scroll', updatePosition)
     }
   }, [open, imageCount, width, maxHeight, setPosition, tooltipRef, triggerRef])
 }
@@ -72,6 +68,7 @@ export function useTooltipDismiss(options: DismissOptions) {
   const closeOnEscape = useEffectEvent((event: KeyboardEvent) => {
     if (event.key === 'Escape') close()
   })
+  const closeOnScroll = useEffectEvent(() => close())
 
   useEffect(() => {
     window.addEventListener(DRAG_SCROLL_START, closeOnDrag)
@@ -83,10 +80,14 @@ export function useTooltipDismiss(options: DismissOptions) {
 
     document.addEventListener('pointerdown', closeOnOutsidePointerDown)
     document.addEventListener('keydown', closeOnEscape)
+    window.addEventListener('scroll', closeOnScroll, true)
+    window.visualViewport?.addEventListener('scroll', closeOnScroll)
 
     return () => {
       document.removeEventListener('pointerdown', closeOnOutsidePointerDown)
       document.removeEventListener('keydown', closeOnEscape)
+      window.removeEventListener('scroll', closeOnScroll, true)
+      window.visualViewport?.removeEventListener('scroll', closeOnScroll)
     }
   }, [open])
 }

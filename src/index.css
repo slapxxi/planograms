@@ -58,6 +58,12 @@
   background: color-mix(in srgb, var(--surface) 90%, transparent);
 }
 
+button:active:not(:disabled),
+[role='button']:active:not(:disabled) {
+  filter: brightness(0.94);
+  transform: scale(0.98);
+}
+
 .drag-scroll img {
   -webkit-user-drag: none;
   user-select: none;

@@ -39,6 +39,15 @@ export function useSearchState() {
   return [search, setSearch] as const
 }
 
+export function useSearchSubmission() {
+  const [submitted, setSubmitted] = useState(false)
+  return {
+    reset: () => setSubmitted(false),
+    set: setSubmitted,
+    submitted,
+  } as const
+}
+
 export function useCollapsedGroupsState() {
   const [collapsedGroups, setCollapsedGroups] =
     useState<Set<string>>(readCollapsedGroups)

@@ -1,6 +1,8 @@
 import type { Group } from '~/data/planograms'
 import { numberProducts } from '~/data/planograms'
 
+export const MOBILE_SEARCH_MEDIA_QUERY = '(max-width: 639px)'
+
 export type SearchResult = {
   number: number
   name: string
