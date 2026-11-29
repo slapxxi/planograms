@@ -13,3 +13,9 @@ export function isGroupCollapsed(
 ) {
   return collapsedGroups.has(groupId)
 }
+
+export function getGroupHighlightClass(manualCount: number) {
+  return manualCount > 0
+    ? 'outline-2 outline-dashed outline-(--group-accent) outline-offset-2'
+    : ''
+}

@@ -261,7 +261,7 @@ let App = () => {
   return (
     <main className="min-h-screen bg-(--app-bg) px-2 pb-2 font-sans text-(--app-text) antialiased md:px-3 md:pb-4">
       <div className="mx-auto">
-        <div className="sticky top-0 z-30 bg-(--app-bg) pt-2 pb-2 md:pt-4">
+        <div className="sticky top-0 z-[60] -mx-2 bg-(--app-bg)/90 px-2 pt-2 pb-2 backdrop-blur-sm md:-mx-3 md:px-3 md:pt-4">
           <SearchBar
             onDone={handleDone}
             onHoverChange={handleResultHover}
@@ -301,7 +301,7 @@ let App = () => {
           </div>
         </header>
 
-        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2 bg-(--app-bg) md:sticky md:top-16 md:z-[25] md:-mx-3 md:px-3 md:py-1.5">
+        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2 bg-(--app-bg)/90 backdrop-blur-sm md:sticky md:top-16 md:z-[25] md:-mx-3 md:px-3 md:py-1.5">
           <p className="text-[13px] text-(--muted-text)">
             Позиций: {products.length} · Фейсов: {totalFaces}
           </p>

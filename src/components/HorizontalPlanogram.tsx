@@ -1,6 +1,7 @@
 import DragScrollArea from '~/components/DragScrollArea'
 import GroupHeading from '~/components/GroupHeading'
 import {
+  getGroupHighlightClass,
   getGroupView,
   isGroupCollapsed,
 } from '~/components/HorizontalPlanogram.config'
@@ -58,7 +59,7 @@ let HorizontalPlanogram = (props: Props) => {
 
         return (
           <section
-            className="planogram-group mb-6 overflow-x-clip rounded-xs border border-(--border) bg-(--surface)"
+            className={`planogram-group mb-6 overflow-x-clip rounded-xs border border-(--border) bg-(--surface) ${getGroupHighlightClass(manualCount)}`}
             data-group-id={group.id}
             key={group.id}
             style={groupStyle(group)}
