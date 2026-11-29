@@ -14,6 +14,7 @@ import {
 } from '~/components/ProductTooltip.config'
 import type { TooltipPosition } from '~/components/ProductTooltip.config'
 import {
+  useLongPress,
   useTooltipDismiss,
   useTooltipPosition,
 } from '~/components/ProductTooltip.hooks'
@@ -65,8 +66,16 @@ let ProductTooltip = (props: Props) => {
     tooltipRef,
     triggerRef,
   })
+  const longPress = useLongPress({
+    enabled: Boolean(onManualToggle),
+    onLongPress: () => onManualToggle?.(),
+  })
 
   const handleContextMenu = (event: ReactMouseEvent<HTMLButtonElement>) => {
+    if (longPress.wasLongPress()) {
+      event.preventDefault()
+      return
+    }
     if (!onManualToggle) return
     event.preventDefault()
     onManualToggle()
@@ -74,6 +83,7 @@ let ProductTooltip = (props: Props) => {
 
   const handlePointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
     pointerType.current = event.pointerType
+    longPress.onPointerDown(event)
   }
 
   const handlePointerEnter = (event: ReactPointerEvent<HTMLButtonElement>) => {
@@ -82,10 +92,24 @@ let ProductTooltip = (props: Props) => {
   }
 
   const handlePointerLeave = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    longPress.onPointerLeave()
     if (event.pointerType === 'mouse') setOpened(false)
   }
 
+  const handlePointerMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    longPress.onPointerMove(event)
+  }
+
+  const handlePointerCancel = () => {
+    longPress.onPointerCancel()
+  }
+
+  const handlePointerUp = () => {
+    longPress.onPointerUp()
+  }
+
   const handleKeyDown = (event: ReactKeyboardEvent<HTMLButtonElement>) => {
+    longPress.reset()
     if (event.key === 'Enter' || event.key === ' ') {
       pointerType.current = 'keyboard'
     }
@@ -99,6 +123,7 @@ let ProductTooltip = (props: Props) => {
   const numberLabel = number === undefined ? '' : `${number}. `
 
   const handleClick = () => {
+    if (longPress.wasLongPress()) return
     copyProductName(product)
     if (hasTooltip && pointerType.current !== 'mouse') {
       setOpened((value) => !value)
@@ -115,19 +140,22 @@ let ProductTooltip = (props: Props) => {
             ? `${numberLabel}Показать фото: ${product.name}`
             : `Ячейка ${number}`
         }
-        className={`relative isolate scroll-mt-16 overflow-hidden text-left ${hasTooltip ? 'cursor-help' : ''} ${className}`}
+        className={`relative isolate scroll-mt-16 touch-manipulation overflow-hidden text-left select-none [-webkit-touch-callout:none] ${hasTooltip ? 'cursor-help' : ''} ${className}`}
         data-cell-number={number}
         onClick={handleClick}
         onContextMenu={handleContextMenu}
         onKeyDown={handleKeyDown}
+        onPointerCancel={handlePointerCancel}
         onPointerDown={handlePointerDown}
         onPointerEnter={handlePointerEnter}
         onPointerLeave={handlePointerLeave}
+        onPointerMove={handlePointerMove}
+        onPointerUp={handlePointerUp}
         ref={triggerRef}
         style={style}
         title={
           onManualToggle
-            ? `${product.name} · правый клик — выделить`
+            ? `${product.name} · правый клик или долгое нажатие — выделить`
             : product.name
         }
         type="button"

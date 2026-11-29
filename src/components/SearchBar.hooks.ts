@@ -107,6 +107,12 @@ export function useSearchOverlay(options: SearchOverlayOptions) {
   }, [overlayExpanded])
 
   useLayoutEffect(() => {
+    if (overlayExpanded) {
+      inputRef.current?.focus({ preventScroll: true })
+    }
+  }, [overlayExpanded, inputRef])
+
+  useLayoutEffect(() => {
     if (!isMobile || overlayExpanded) return
     const action = pendingActionRef.current
     if (!action) return

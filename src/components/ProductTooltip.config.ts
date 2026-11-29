@@ -21,6 +21,8 @@ const GAP = 8
 const EDGE = 8
 const MAX_WIDTH = 320
 const COPY_COOLDOWN_MS = 5_000
+export const LONG_PRESS_MS = 500
+export const LONG_PRESS_MOVE_TOLERANCE = 8
 let lastCopiedName: string | null = null
 let lastCopiedAt = 0
 

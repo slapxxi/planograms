@@ -1,6 +1,10 @@
-import { useEffect, useEffectEvent, useLayoutEffect } from 'react'
-import type { RefObject } from 'react'
-import { createTooltipPositionUpdater } from '~/components/ProductTooltip.config'
+import { useEffect, useEffectEvent, useLayoutEffect, useRef } from 'react'
+import type { PointerEvent as ReactPointerEvent, RefObject } from 'react'
+import {
+  createTooltipPositionUpdater,
+  LONG_PRESS_MS,
+  LONG_PRESS_MOVE_TOLERANCE,
+} from '~/components/ProductTooltip.config'
 import type { TooltipPosition } from '~/components/ProductTooltip.config'
 import { DRAG_SCROLL_START } from '~/lib/constants'
 
@@ -90,4 +94,79 @@ export function useTooltipDismiss(options: DismissOptions) {
       window.visualViewport?.removeEventListener('scroll', closeOnScroll)
     }
   }, [open])
+}
+
+type LongPressOptions = {
+  enabled: boolean
+  onLongPress: () => void
+}
+
+export function useLongPress(options: LongPressOptions) {
+  const { enabled, onLongPress } = options
+  const timerRef = useRef<number | null>(null)
+  const startRef = useRef<{ x: number; y: number } | null>(null)
+  const firedRef = useRef(false)
+  const onLongPressRef = useRef(onLongPress)
+
+  useEffect(() => {
+    onLongPressRef.current = onLongPress
+  }, [onLongPress])
+
+  const clear = () => {
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current)
+      timerRef.current = null
+    }
+    startRef.current = null
+  }
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current)
+      }
+    }
+  }, [])
+
+  return {
+    reset() {
+      firedRef.current = false
+      clear()
+    },
+    onPointerDown(event: ReactPointerEvent<HTMLElement>) {
+      firedRef.current = false
+      if (!enabled || event.pointerType === 'mouse' || event.button !== 0) {
+        return
+      }
+
+      startRef.current = { x: event.clientX, y: event.clientY }
+      timerRef.current = window.setTimeout(() => {
+        timerRef.current = null
+        startRef.current = null
+        firedRef.current = true
+        onLongPressRef.current()
+      }, LONG_PRESS_MS)
+    },
+    onPointerMove(event: ReactPointerEvent<HTMLElement>) {
+      if (timerRef.current === null || !startRef.current) return
+
+      const dx = event.clientX - startRef.current.x
+      const dy = event.clientY - startRef.current.y
+      if (Math.hypot(dx, dy) > LONG_PRESS_MOVE_TOLERANCE) {
+        clear()
+      }
+    },
+    onPointerUp() {
+      clear()
+    },
+    onPointerCancel() {
+      clear()
+    },
+    onPointerLeave() {
+      clear()
+    },
+    wasLongPress() {
+      return firedRef.current
+    },
+  }
 }

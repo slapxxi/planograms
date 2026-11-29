@@ -1,5 +1,9 @@
 import { cloneElement, useRef, useState } from 'react'
-import type { FocusEvent, FormEvent } from 'react'
+import type {
+  FocusEvent,
+  FormEvent,
+  MouseEvent as ReactMouseEvent,
+} from 'react'
 import { CLOSE_ICON, RECENT_QUERIES_LABEL } from '~/components/SearchBar.config'
 import {
   useSearchOverlay,
@@ -78,6 +82,12 @@ let SearchBar = (props: Props) => {
     handleFocus()
   }
 
+  const handleClear = (event: ReactMouseEvent<HTMLButtonElement>) => {
+    event.stopPropagation()
+    onQueryChange('')
+    if (isMobile) inputRef.current?.blur()
+  }
+
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     handleDone()
@@ -117,7 +127,7 @@ let SearchBar = (props: Props) => {
           <button
             aria-label="Очистить поиск"
             className="flex h-full w-7 shrink-0 items-center justify-center bg-(--surface)/70 text-(--muted-text) hover:text-(--app-text)"
-            onClick={() => onQueryChange('')}
+            onClick={handleClear}
             onMouseDown={(event) => event.preventDefault()}
             type="button"
           >
