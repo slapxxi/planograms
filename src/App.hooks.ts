@@ -167,6 +167,41 @@ export function useCellReveal(options: CellRevealOptions) {
   }
 }
 
+export function useStickySurface() {
+  const searchRef = useRef<HTMLDivElement>(null)
+  const controlsRef = useRef<HTMLDivElement>(null)
+  const [height, setHeight] = useState(0)
+
+  useLayoutEffect(() => {
+    const search = searchRef.current
+    const controls = controlsRef.current
+    if (!search || !controls) return
+
+    const updateHeight = () => {
+      const searchRect = search.getBoundingClientRect()
+      const controlsRect = controls.getBoundingClientRect()
+      const joined = controlsRect.top <= searchRect.bottom + 1
+      const nextHeight = searchRect.height + (joined ? controlsRect.height : 0)
+      setHeight((current) => (current === nextHeight ? current : nextHeight))
+    }
+
+    const observer = new ResizeObserver(updateHeight)
+    observer.observe(search)
+    observer.observe(controls)
+    window.addEventListener('scroll', updateHeight, { passive: true })
+    window.addEventListener('resize', updateHeight)
+    updateHeight()
+
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', updateHeight)
+      window.removeEventListener('resize', updateHeight)
+    }
+  }, [])
+
+  return { controlsRef, height, searchRef }
+}
+
 type SearchPreviewOptions = {
   collapsedGroups: Set<string>
   revealCell: (result: SearchResult, focus?: boolean) => void

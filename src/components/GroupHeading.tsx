@@ -30,7 +30,7 @@ let GroupHeading = (props: Props) => {
   } = props
   return (
     <div
-      className={`flex items-center gap-2.5 rounded-[2px] border-l-[6px] border-[color:var(--group-accent)] bg-(--group-surface)/90 px-4 py-3 backdrop-blur-sm ${className}`}
+      className={`flex items-center gap-2.5 rounded-[2px] border-l-[6px] border-[color:var(--group-accent)] bg-(--group-surface)/90 px-4 py-3 md:backdrop-blur-sm ${className}`}
       style={{ ...groupStyle(group), ...style }}
     >
       <span

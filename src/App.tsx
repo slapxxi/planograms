@@ -17,6 +17,7 @@ import {
   useSearchPreview,
   useSearchState,
   useSearchSubmission,
+  useStickySurface,
   useUrlStateSync,
 } from '~/App.hooks'
 import CellSizeSwitcher from '~/components/CellSizeSwitcher'
@@ -38,6 +39,11 @@ import { useTheme } from '~/theme'
 
 let App = () => {
   const { theme, setTheme } = useTheme()
+  const {
+    controlsRef,
+    height: stickySurfaceHeight,
+    searchRef,
+  } = useStickySurface()
   const [cellSize, setCellSize] = useCellSizeState()
   const [search, setSearch] = useSearchState()
   const isMobileSearch = useMediaQuery(MOBILE_SEARCH_MEDIA_QUERY)
@@ -260,8 +266,18 @@ let App = () => {
 
   return (
     <main className="min-h-screen bg-(--app-bg) px-2 pb-2 font-sans text-(--app-text) antialiased md:px-3 md:pb-4">
+      {stickySurfaceHeight > 0 ? (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed inset-x-0 top-0 z-24 bg-(--app-bg)/90 md:backdrop-blur-md"
+          style={{ height: stickySurfaceHeight }}
+        />
+      ) : null}
       <div className="mx-auto">
-        <div className="sticky top-0 z-[60] -mx-2 bg-(--app-bg)/90 px-2 pt-2 pb-2 backdrop-blur-sm md:-mx-3 md:px-3 md:pt-4">
+        <div
+          className="sticky top-0 z-60 -mx-2 px-2 pt-2 pb-2 md:-mx-3 md:px-3 md:pt-4"
+          ref={searchRef}
+        >
           <SearchBar
             onDone={handleDone}
             onHoverChange={handleResultHover}
@@ -289,7 +305,7 @@ let App = () => {
           <div className="flex flex-wrap items-center gap-2">
             <CellSizeSwitcher onChange={setCellSize} size={cellSize} />
             <button
-              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-sm bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleClearStorage}
               title="Удалить сохранённые настройки интерфейса"
               type="button"
@@ -301,13 +317,16 @@ let App = () => {
           </div>
         </header>
 
-        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2 bg-(--app-bg)/90 backdrop-blur-sm md:sticky md:top-16 md:z-[25] md:-mx-3 md:px-3 md:py-1.5">
+        <div
+          className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2 md:sticky md:top-16 md:z-25 md:-mx-3 md:px-3 md:py-1.5"
+          ref={controlsRef}
+        >
           <p className="text-[13px] text-(--muted-text)">
             Позиций: {products.length} · Фейсов: {totalFaces}
           </p>
           <div className="flex flex-wrap items-center gap-2">
             <button
-              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-sm bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleToggleAllViews}
               title={
                 allFaces
