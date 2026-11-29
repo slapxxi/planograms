@@ -170,20 +170,23 @@ type SearchPreviewOptions = {
 export function useSearchPreview(options: SearchPreviewOptions) {
   const { collapsedGroups, revealCell, setCollapsedGroups } = options
   const [hoveredNumber, setHoveredNumber] = useState<number | null>(null)
+  const [hoveredNumbers, setHoveredNumbers] = useState<Set<number>>(new Set())
   const snapshotRef = useRef<Set<string> | null>(null)
 
   const capturePreview = () => {
     if (!snapshotRef.current) snapshotRef.current = new Set(collapsedGroups)
   }
 
-  const showPreview = (result: SearchResult) => {
+  const showPreview = (result: SearchResult, matches: SearchResult[]) => {
     capturePreview()
     setHoveredNumber(result.number)
+    setHoveredNumbers(new Set(matches.map((match) => match.number)))
     revealCell(result)
   }
 
   const restorePreview = () => {
     setHoveredNumber(null)
+    setHoveredNumbers(new Set())
     const snapshot = snapshotRef.current
     snapshotRef.current = null
     if (snapshot) setCollapsedGroups(snapshot)
@@ -192,25 +195,36 @@ export function useSearchPreview(options: SearchPreviewOptions) {
   const clearPreview = () => {
     snapshotRef.current = null
     setHoveredNumber(null)
+    setHoveredNumbers(new Set())
   }
 
   const commitPreview = (result: SearchResult) => {
     const snapshot = snapshotRef.current
     snapshotRef.current = null
     setHoveredNumber(null)
+    setHoveredNumbers(new Set())
     if (!snapshot) return
     const next = new Set(snapshot)
     next.delete(result.groupId)
     setCollapsedGroups(next)
   }
 
-  const handleHoverChange = (result: SearchResult | null) => {
-    if (result) showPreview(result)
+  const handleHoverChange = (
+    result: SearchResult | null,
+    matches: SearchResult[] = [],
+  ) => {
+    if (result) showPreview(result, matches.length ? matches : [result])
   }
 
-  const handleQueryPreview = (result: SearchResult | null) => {
-    if (result) showPreview(result)
-    else setHoveredNumber(null)
+  const handleQueryPreview = (
+    result: SearchResult | null,
+    matches: SearchResult[] = [],
+  ) => {
+    if (result) showPreview(result, matches.length ? matches : [result])
+    else {
+      setHoveredNumber(null)
+      setHoveredNumbers(new Set())
+    }
   }
 
   return {
@@ -219,6 +233,7 @@ export function useSearchPreview(options: SearchPreviewOptions) {
     handleHoverChange,
     handleQueryPreview,
     hoveredNumber,
+    hoveredNumbers,
     restorePreview,
   }
 }

@@ -12,14 +12,18 @@ let CellSizeSwitcher = (props: Props) => {
   return (
     <div
       aria-label="Размер ячеек"
-      className="inline-flex w-full gap-1 rounded-[2px] bg-(--control-bg) p-1 sm:w-auto"
+      className="inline-flex h-10 w-full gap-1 rounded-[4px] bg-(--control-bg) sm:w-auto"
       role="group"
     >
       {CELL_SIZES.map((item) => (
         <button
           aria-label={`Размер ячеек: ${item.toUpperCase()}`}
           aria-pressed={size === item}
-          className={`flex flex-1 items-center justify-center rounded-[2px] px-2.5 py-2 text-xs font-medium uppercase transition-colors sm:flex-none ${size === item ? 'bg-(--control-active-bg) text-(--control-active-text) shadow-sm' : 'text-(--control-text) hover:bg-(--control-hover)'}`}
+          className={`flex h-full flex-1 items-center justify-center rounded-[4px] px-2.5 text-xs font-medium uppercase transition-colors sm:flex-none ${
+            size === item
+              ? 'bg-(--control-active-bg) text-(--control-active-text) shadow-sm hover:bg-(--control-hover)'
+              : 'text-(--control-text) hover:bg-(--control-hover)'
+          }`}
           key={item}
           onClick={() => onChange(item)}
           title={`Размер ячеек: ${item.toUpperCase()}`}

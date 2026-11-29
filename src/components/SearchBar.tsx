@@ -99,8 +99,11 @@ let SearchBar = (props: Props) => {
   const form = (
     <form className="flex items-center gap-2" onSubmit={handleSubmit}>
       <div
-        className="flex h-10 min-w-0 flex-1 items-center gap-2 rounded-[2px] bg-(--surface) px-2 active:bg-(--control-hover) focus-within:shadow-[0_0_0_1px_rgba(56,189,248,0.25),0_0_8px_rgba(56,189,248,0.2)]"
-        onClick={isMobile ? () => inputRef.current?.focus() : undefined}
+        className="flex h-10 min-w-0 flex-1 items-center gap-2 rounded-[4px] bg-(--surface) px-2 hover:bg-(--control-hover) active:bg-(--control-hover) focus-within:shadow-[0_0_0_1px_rgba(56,189,248,0.25),0_0_8px_rgba(56,189,248,0.2)]"
+        onClick={() => {
+          setFocused(true)
+          if (isMobile) inputRef.current?.focus()
+        }}
       >
         <svg
           aria-hidden="true"
@@ -126,7 +129,7 @@ let SearchBar = (props: Props) => {
         {isMobile && query ? (
           <button
             aria-label="Очистить поиск"
-            className="flex h-full w-7 shrink-0 items-center justify-center bg-(--surface)/70 text-(--muted-text) hover:text-(--app-text)"
+            className="flex h-full w-7 shrink-0 items-center justify-center rounded-[4px] bg-(--surface)/70 text-(--muted-text) hover:bg-(--control-hover) hover:text-(--app-text)"
             onClick={handleClear}
             onMouseDown={(event) => event.preventDefault()}
             type="button"
@@ -138,7 +141,7 @@ let SearchBar = (props: Props) => {
       {!isMobile && query ? (
         <button
           aria-label="Очистить поиск"
-          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
+          className="flex size-10 shrink-0 items-center justify-center rounded-[4px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
           onClick={() => onQueryChange('')}
           onMouseDown={(event) => event.preventDefault()}
           type="button"
@@ -149,7 +152,7 @@ let SearchBar = (props: Props) => {
       {isMobile && expanded ? (
         <button
           aria-label="Закрыть поиск"
-          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
+          className="flex size-10 shrink-0 items-center justify-center rounded-[4px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
           onClick={() => closeSearch()}
           onMouseDown={(event) => event.preventDefault()}
           type="button"
@@ -174,7 +177,7 @@ let SearchBar = (props: Props) => {
               {results.map((result) => (
                 <li key={result.number}>
                   <button
-                    className="flex w-full items-center gap-2 rounded-[2px] px-1 py-1.5 text-left hover:bg-(--control-hover)"
+                    className="flex w-full items-center gap-2 rounded-[4px] px-1 py-1.5 text-left hover:bg-(--control-hover)"
                     onClick={() => handleSelect(result)}
                     onFocus={() => onHoverChange(result)}
                     onMouseDown={(event) => event.preventDefault()}
@@ -209,7 +212,7 @@ let SearchBar = (props: Props) => {
             {recentQueries.map((recentQuery) => (
               <li key={recentQuery}>
                 <button
-                  className="flex w-full items-center gap-2 rounded-[2px] px-1 py-1.5 text-left hover:bg-(--control-hover)"
+                  className="flex w-full items-center gap-2 rounded-[4px] px-1 py-1.5 text-left hover:bg-(--control-hover)"
                   onClick={() => handleRecentSelect(recentQuery)}
                   onFocus={() => onRecentHover(recentQuery)}
                   onMouseDown={(event) => event.preventDefault()}

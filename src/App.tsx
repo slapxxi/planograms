@@ -3,6 +3,8 @@ import {
   addRecentQuery,
   CLEAR_STORAGE_ICON,
   COLLAPSE_ALL_ICON,
+  COLLAPSE_NO_MATCH_ICON,
+  EXPAND_MATCH_ICON,
   MODE_ICONS,
 } from '~/App.config'
 import {
@@ -76,6 +78,7 @@ let App = () => {
     handleHoverChange,
     handleQueryPreview,
     hoveredNumber,
+    hoveredNumbers,
     restorePreview,
   } = useSearchPreview({
     collapsedGroups,
@@ -85,12 +88,13 @@ let App = () => {
 
   const previewEnabled = !isMobileSearch || submitted
   const activeNumber = previewEnabled ? (hoveredNumber ?? selectedNumber) : null
-  const searchMatchedNumbers =
-    activeNumber === null
-      ? previewEnabled
-        ? new Set(results.map((result) => result.number))
-        : new Set<number>()
-      : new Set([activeNumber])
+  const searchMatchedNumbers = previewEnabled
+    ? new Set([
+        ...results.map((result) => result.number),
+        ...hoveredNumbers,
+        ...(selectedNumber === null ? [] : [selectedNumber]),
+      ])
+    : new Set<number>()
   const matchedNumbers = new Set([
     ...searchMatchedNumbers,
     ...manualSelectedNumbers,
@@ -99,6 +103,20 @@ let App = () => {
     group.shelves.flatMap((shelf) => shelf.products),
   )
   const totalFaces = products.reduce((sum, product) => sum + product.faces, 0)
+  const searchActive = previewEnabled && Boolean(query.trim())
+  const matchedGroupIds = new Set(results.map((result) => result.groupId))
+  const groupsWithMatches = groups.filter((group) =>
+    matchedGroupIds.has(group.id),
+  )
+  const groupsWithoutMatches = groups.filter(
+    (group) => !matchedGroupIds.has(group.id),
+  )
+  const matchesExpanded = groupsWithMatches.every(
+    (group) => !collapsedGroups.has(group.id),
+  )
+  const nonMatchesCollapsed = groupsWithoutMatches.every((group) =>
+    collapsedGroups.has(group.id),
+  )
 
   const toggleGroup = (id: string) => {
     setCollapsedGroups((current) => {
@@ -118,10 +136,10 @@ let App = () => {
       return
     }
 
-    const topResult = searchProducts(groups, next)[0] ?? null
+    const nextResults = searchProducts(groups, next)
     setSearch({ query: next, selectedNumber: null })
     setResultsVisible(true)
-    if (!isMobileSearch) handleQueryPreview(topResult)
+    if (!isMobileSearch) handleQueryPreview(nextResults[0] ?? null, nextResults)
   }
 
   const handleUrlQueryChange = (next: string) => {
@@ -138,46 +156,55 @@ let App = () => {
     onViews: setViews,
   })
 
+  const rememberQuery = (value: string) => {
+    const trimmed = value.trim()
+    if (!trimmed) return
+    setRecentQueries((current) => addRecentQuery(current, trimmed))
+  }
+
   const selectResult = (result: SearchResult, value = result.name) => {
     setSubmission(true)
     commitPreview(result)
     setSearch({ query: value, selectedNumber: result.number })
     setResultsVisible(false)
-    setRecentQueries((current) => addRecentQuery(current, value))
     revealCell(result, true)
   }
 
-  const handleSelect = (result: SearchResult) => selectResult(result)
+  const handleSelect = (result: SearchResult) => {
+    rememberQuery(result.name)
+    selectResult(result)
+  }
 
-  const handleDone = () => {
+  const submitQuery = (value: string) => {
+    rememberQuery(value)
     setSubmission(true)
     setResultsVisible(false)
-    const result = findResultByName(groups, query)
+    const result = findResultByName(groups, value)
     if (result) {
-      selectResult(result, query)
+      selectResult(result, value)
       return
     }
 
     clearPreview()
-    const firstResult = results[0]
+    setSearch({ query: value, selectedNumber: null })
+    const firstResult = searchProducts(groups, value)[0]
     if (firstResult) revealCell(firstResult)
   }
 
+  const handleDone = () => submitQuery(query)
+
   const handleResultHover = (result: SearchResult | null) => {
     if (!previewEnabled) return
-    handleHoverChange(result)
+    handleHoverChange(result, results)
   }
 
   const handleRecentHover = (query: string) => {
     if (!previewEnabled) return
-    const result = findResultByName(groups, query)
-    if (result) handleHoverChange(result)
+    const recentResults = searchProducts(groups, query)
+    handleHoverChange(recentResults[0] ?? null, recentResults)
   }
 
-  const handleRecentSelect = (query: string) => {
-    const result = findResultByName(groups, query)
-    if (result) handleSelect(result)
-  }
+  const handleRecentSelect = (query: string) => submitQuery(query)
 
   const allCollapsed = groups.every((group) => collapsedGroups.has(group.id))
   const allFaces = groups.every((group) => views[group.id] === 'faces')
@@ -196,6 +223,24 @@ let App = () => {
     setCollapsedGroups(
       allCollapsed ? new Set() : new Set(groups.map((group) => group.id)),
     )
+  }
+
+  const handleCollapseWithoutMatches = () => {
+    clearPreview()
+    setCollapsedGroups((current) => {
+      const next = new Set(current)
+      for (const group of groupsWithoutMatches) next.add(group.id)
+      return next
+    })
+  }
+
+  const handleExpandWithMatches = () => {
+    clearPreview()
+    setCollapsedGroups((current) => {
+      const next = new Set(current)
+      for (const group of groupsWithMatches) next.delete(group.id)
+      return next
+    })
   }
 
   const handleClearStorage = () => {
@@ -241,7 +286,7 @@ let App = () => {
           <div className="flex flex-wrap items-center gap-2">
             <CellSizeSwitcher onChange={setCellSize} size={cellSize} />
             <button
-              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-2 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleClearStorage}
               title="Удалить сохранённые настройки интерфейса"
               type="button"
@@ -259,7 +304,7 @@ let App = () => {
           </p>
           <div className="flex flex-wrap items-center gap-2">
             <button
-              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-1.5 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleToggleAllViews}
               title={
                 allFaces
@@ -271,8 +316,34 @@ let App = () => {
               {MODE_ICONS[nextView]}
               {nextView === 'faces' ? 'Фейсы' : 'Названия'}
             </button>
+            {searchActive ? (
+              <>
+                <button
+                  className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover) disabled:cursor-not-allowed disabled:opacity-50"
+                  disabled={
+                    groupsWithoutMatches.length === 0 || nonMatchesCollapsed
+                  }
+                  onClick={handleCollapseWithoutMatches}
+                  title="Свернуть таблицы без совпадений"
+                  type="button"
+                >
+                  {COLLAPSE_NO_MATCH_ICON}
+                  Свернуть без совпадений
+                </button>
+                <button
+                  className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover) disabled:cursor-not-allowed disabled:opacity-50"
+                  disabled={groupsWithMatches.length === 0 || matchesExpanded}
+                  onClick={handleExpandWithMatches}
+                  title="Развернуть таблицы с совпадениями"
+                  type="button"
+                >
+                  {EXPAND_MATCH_ICON}
+                  Развернуть с совпадениями
+                </button>
+              </>
+            ) : null}
             <button
-              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-1.5 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleToggleAllGroups}
               title={
                 allCollapsed ? 'Развернуть все таблицы' : 'Свернуть все таблицы'

@@ -19,7 +19,7 @@ const MANUAL_SELECTION_PARAM = 'm'
 const STATE_SEPARATOR = '.'
 const STATE_RADIX = 36
 const STATE_TOKEN_PATTERN = /^[0-9a-z]+$/i
-const RECENT_QUERY_LIMIT = 3
+const RECENT_QUERY_LIMIT = 5
 const FOCUS_VIEWPORT_RATIO = 0.42
 
 const iconProps = {
@@ -44,6 +44,20 @@ export const COLLAPSE_ALL_ICON = createElement(
   'svg',
   iconProps,
   createElement('path', { d: 'm6 9 6 6 6-6' }),
+)
+
+export const COLLAPSE_NO_MATCH_ICON = createElement(
+  'svg',
+  iconProps,
+  createElement('path', { d: 'M4 6h16M4 12h10M4 18h16' }),
+  createElement('path', { d: 'm15 16 3 3 3-3' }),
+)
+
+export const EXPAND_MATCH_ICON = createElement(
+  'svg',
+  iconProps,
+  createElement('path', { d: 'M4 6h16M4 12h10M4 18h16' }),
+  createElement('path', { d: 'm15 10 3-3 3 3' }),
 )
 
 export const MODE_ICONS: Record<GroupView, ReactNode> = {
