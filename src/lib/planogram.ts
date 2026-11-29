@@ -27,11 +27,15 @@ export function productUnits(product: Product) {
   return Math.round(faceSpanToCm(product.faceSpan ?? product.faces))
 }
 
-export function shelfUnits(shelf: NumberedShelf) {
+export function shelfCm(shelf: NumberedShelf) {
   return shelf.products.reduce(
-    (sum, item) => sum + productUnits(item.product),
+    (sum, { product }) => sum + faceSpanToCm(product.faceSpan ?? product.faces),
     0,
   )
+}
+
+export function shelfUnits(shelf: NumberedShelf) {
+  return Math.round(shelfCm(shelf))
 }
 
 export function cellWidth(

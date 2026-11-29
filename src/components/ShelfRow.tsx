@@ -5,9 +5,10 @@ import {
   getPaddingClass,
 } from '~/components/ShelfRow.config'
 import type { NumberedShelf } from '~/data/planograms'
+import { formatCm } from '~/data/planograms'
 import type { CellSize } from '~/lib/constants'
 import type { GroupView } from '~/lib/planogram'
-import { cellStyle, firstImage, shelfStyle } from '~/lib/planogram'
+import { cellStyle, firstImage, shelfCm, shelfStyle } from '~/lib/planogram'
 
 type Props = {
   cellSize: CellSize
@@ -33,36 +34,42 @@ let ShelfRow = (props: Props) => {
   } = props
 
   return (
-    <div
-      className="flex border-t border-(--border-subtle) py-1"
-      style={shelfStyle(shelf, cellSize)}
-    >
-      {shelf.products.map(({ product, number }, index) => {
-        const showFaces = view === 'faces' && Boolean(firstImage(product))
-        const matched = matchedNumbers.has(number)
-        const manualSelected = manualSelectedNumbers.has(number)
-        const selected = selectedNumber === number || manualSelected
-        const highlightClass = getHighlightClass({
-          matched,
-          searching,
-          selected,
-        })
-        const paddingClass = getPaddingClass(showFaces, cellSize)
+    <div className="flex items-center border-t border-(--border-subtle) py-1">
+      <div className="flex" style={shelfStyle(shelf, cellSize)}>
+        {shelf.products.map(({ product, number }, index) => {
+          const showFaces = view === 'faces' && Boolean(firstImage(product))
+          const matched = matchedNumbers.has(number)
+          const manualSelected = manualSelectedNumbers.has(number)
+          const selected = selectedNumber === number || manualSelected
+          const highlightClass = getHighlightClass({
+            matched,
+            searching,
+            selected,
+          })
+          const paddingClass = getPaddingClass(showFaces, cellSize)
 
-        return (
-          <ProductTooltip
-            className={`${showFaces ? 'w-full' : 'items-start leading-[1.35]'} ${paddingClass} ${highlightClass} flex min-w-0 items-stretch justify-between gap-1 rounded-xs border border-(--border) bg-(--group-surface) text-xs`}
-            hideBackground={showFaces}
-            key={`${product.name}-${index}`}
-            number={number}
-            onManualToggle={() => onToggleManualSelection(number)}
-            product={product}
-            style={cellStyle(product, cellSize)}
-          >
-            <ProductContent cellSize={cellSize} product={product} view={view} />
-          </ProductTooltip>
-        )
-      })}
+          return (
+            <ProductTooltip
+              className={`${showFaces ? 'w-full' : 'items-start leading-[1.35]'} ${paddingClass} ${highlightClass} flex min-w-0 items-stretch justify-between gap-1 rounded-xs border border-(--border) bg-(--group-surface) text-xs`}
+              hideBackground={showFaces}
+              key={`${product.name}-${index}`}
+              number={number}
+              onManualToggle={() => onToggleManualSelection(number)}
+              product={product}
+              style={cellStyle(product, cellSize)}
+            >
+              <ProductContent
+                cellSize={cellSize}
+                product={product}
+                view={view}
+              />
+            </ProductTooltip>
+          )
+        })}
+      </div>
+      <span className="shrink-0 pl-2 text-[11px] whitespace-nowrap text-(--muted-text)">
+        {formatCm(shelfCm(shelf))} см
+      </span>
     </div>
   )
 }

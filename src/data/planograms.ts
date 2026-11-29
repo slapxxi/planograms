@@ -2293,7 +2293,173 @@ export const groups: Group[] = [
     title: 'Детское питание',
     color: '#c2185b',
     background: '#fce8ef',
-    shelves: [],
+    shelves: [
+      {
+        products: [
+          {
+            name: 'Каша молочная Беллакт 3% 150г пл/ст',
+            faces: 2,
+            faceSpan: 2.5,
+            height: 3,
+            images: ['kashaMolochnayaBellakt3PlSt150g'],
+          },
+          {
+            name: 'Каша молочная Беллакт в асс 207г т/пак',
+            faces: 3,
+            faceSpan: 2.375,
+            height: 2,
+            images: ['kashaMolochnayaBellaktAss207gTPak'],
+          },
+          {
+            name: 'Каша (молочная, йогуртная) ФрутоНяня в асс 200мл т/пак',
+            faces: 3,
+            faceSpan: 1.875,
+            height: 2,
+            images: ['kashaFrutonyaAss200mlTPak'],
+          },
+          {
+            name: 'Каша Агуша в асс д/п 190-200мл ТБА',
+            faces: 2,
+            faceSpan: 1.875,
+            height: 2,
+            images: ['kashaAgushaAssDP190200mlTba'],
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Молоко детское т/пак Депи, Беллакт (при отсутствии ставить Бабушкину крынку и Рогачевский КМК) 200-250г',
+            faces: 8,
+            faceSpan: 6.25,
+            height: 2,
+            images: [
+              'milkDepi250',
+              'milkBellakt200ml',
+              'milkBabushkinaKrynka200',
+              'milkRogachev200ml',
+            ],
+          },
+          {
+            name: 'Кефиры в асс ТБА',
+            faces: 4,
+            faceSpan: 2.5,
+            height: 2,
+            images: ['kefirAssortedTba1', 'kefirAssortedTba2'],
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Коктейль молочный Растишка в асс 2% д/п 210г т/пак',
+            faces: 3,
+            faceSpan: 1.875,
+            height: 2,
+            images: ['kokteylMolochnyyRastishkaAss2DP210gTPak'],
+          },
+          {
+            name: 'Коктейли молочные 210г ТБА',
+            faces: 5,
+            faceSpan: 4.375,
+            images: [
+              'kokteylMolochnyyAss210gTba1',
+              'kokteylMolochnyyAss210gTba2',
+            ],
+          },
+          {
+            name: 'Коктейль молочный ФрутоНяня в асс 200мл т/пак',
+            faces: 4,
+            faceSpan: 2.5,
+            height: 2,
+            images: ['kokteylMolochnyyFrutonyaAss200mlTPak'],
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Продукт к/м Актимуно Кидс в асс 95г п/бут',
+            faces: 3,
+            faceSpan: 1.875,
+            height: 2,
+            images: ['produktKmAktimunoKidsAss95gPBut'],
+          },
+          {
+            name: 'Бифидопродукт Бифидин в асс 200г пл/ст',
+            faces: 4,
+            faceSpan: 3.75,
+            height: 2,
+            images: ['bifidoproduktBifidinAss200gPlSt'],
+          },
+          {
+            name: 'Продукт к/м Беллакт Биолакт в асс д/п 210г',
+            faces: 4,
+            faceSpan: 3.125,
+            height: 3,
+            images: ['produktKmBellaktBiolaktAssDP210g'],
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Йогурт питьевой Растишка 90/190г п/бут',
+            faces: 2,
+            faceSpan: 1.25,
+            height: 2,
+            images: ['yogurtPitevoyRastishka90190gPBut'],
+          },
+          {
+            name: 'Йогурт Беллакт в асс д/п 210г ТБА',
+            faces: 3,
+            faceSpan: 2.5,
+            height: 2,
+            images: ['yogurtBellaktAssDP210gTba'],
+          },
+          {
+            name: 'Йогурты/творожки Беллакт для детей пл.ст. 100г/Творог Рогачевъ от 6 месяцев до 3 лет 100г',
+            faces: 6,
+            faceSpan: 4.375,
+            height: 3,
+            images: [
+              'yogurtTvorozhkiBellaktDlyaDeteyPlSt100g',
+              'tvorogRogachevOt6MesyatsevDo3Let100g',
+            ],
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Йогурт Растишка в асс 70г 115-116г пл.ст.',
+            faces: 2,
+            faceSpan: 1.25,
+            height: 2,
+            images: [
+              'yogurtRastishkaAss70gPlSt',
+              'yogurtRastishkaAss115116gPlSt',
+            ],
+          },
+          {
+            name: 'Десерт ФрутоНяня/ФрутоKids в асс 90г',
+            faces: 3,
+            images: ['desertFrutonyaFrutoKidsAss90g'],
+          },
+          {
+            name: 'Пюре Фиксики/Маша и Медведь 85г дой-пак',
+            faces: 4,
+            images: ['pureFixikiMashaMedved85gDoyPak'],
+          },
+          {
+            name: 'Йогурт Бабушкина крынка в асс д/п 300г п/бут',
+            faces: 2,
+            faceSpan: 1.5,
+            images: ['yogurtBabushkinaKrinkaAssDP300gPBut'],
+          },
+        ],
+      },
+    ],
   },
 ]
 

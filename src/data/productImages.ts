@@ -346,6 +346,28 @@ export type ProductImageKey =
   | 'milkPostavyGorodok1l'
   | 'milkYasBelous1lTba'
   | 'milkMozhno1lTba'
+  | 'kashaMolochnayaBellakt3PlSt150g'
+  | 'kashaMolochnayaBellaktAss207gTPak'
+  | 'kashaFrutonyaAss200mlTPak'
+  | 'kashaAgushaAssDP190200mlTba'
+  | 'kefirAssortedTba1'
+  | 'kefirAssortedTba2'
+  | 'kokteylMolochnyyRastishkaAss2DP210gTPak'
+  | 'kokteylMolochnyyAss210gTba1'
+  | 'kokteylMolochnyyAss210gTba2'
+  | 'kokteylMolochnyyFrutonyaAss200mlTPak'
+  | 'produktKmAktimunoKidsAss95gPBut'
+  | 'bifidoproduktBifidinAss200gPlSt'
+  | 'produktKmBellaktBiolaktAssDP210g'
+  | 'yogurtPitevoyRastishka90190gPBut'
+  | 'yogurtBellaktAssDP210gTba'
+  | 'yogurtTvorozhkiBellaktDlyaDeteyPlSt100g'
+  | 'tvorogRogachevOt6MesyatsevDo3Let100g'
+  | 'yogurtRastishkaAss70gPlSt'
+  | 'yogurtRastishkaAss115116gPlSt'
+  | 'desertFrutonyaFrutoKidsAss90g'
+  | 'pureFixikiMashaMedved85gDoyPak'
+  | 'yogurtBabushkinaKrinkaAssDP300gPBut'
 
 export type ProductImage = {
   name: string
@@ -2496,6 +2518,153 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
   milkMozhno1lTba: {
     name: 'Молоко Можно 1л ТБА',
     src: import.meta.env.BASE_URL + 'products/milk-mozhno-1l-tba.webp',
+    source: 'Фото пользователя',
+  },
+  kashaMolochnayaBellakt3PlSt150g: {
+    name: 'Каша молочная Беллакт 3% 150г пл/ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kasha-molochnaya-bellakt-3-150g-pl-st.webp',
+    source: 'Фото пользователя',
+  },
+  kashaMolochnayaBellaktAss207gTPak: {
+    name: 'Каша молочная Беллакт в асс 207г т/пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kasha-molochnaya-bellakt-ass-207g-t-pak.webp',
+    source: 'Фото пользователя',
+  },
+  kashaFrutonyaAss200mlTPak: {
+    name: 'Каша (молочная, йогуртная) ФрутоНяня в асс 200мл т/пак',
+    src:
+      import.meta.env.BASE_URL + 'products/kasha-frutonya-ass-200ml-t-pak.webp',
+    source: 'Фото пользователя',
+  },
+  kashaAgushaAssDP190200mlTba: {
+    name: 'Каша Агуша в асс д/п 190-200мл ТБА',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kasha-agusha-ass-dp-190-200ml-tba.webp',
+    source: 'Фото пользователя',
+  },
+  kefirAssortedTba1: {
+    name: 'Кефиры в асс ТБА',
+    src: import.meta.env.BASE_URL + 'products/kefir-assorted-tba-1.webp',
+    source: 'Фото пользователя',
+  },
+  kefirAssortedTba2: {
+    name: 'Кефиры в асс ТБА',
+    src: import.meta.env.BASE_URL + 'products/kefir-assorted-tba-2.webp',
+    source: 'Фото пользователя',
+  },
+  kokteylMolochnyyRastishkaAss2DP210gTPak: {
+    name: 'Коктейль молочный Растишка в асс 2% д/п 210г т/пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kokteyl-molochnyy-rastishka-ass-2-dp-210g-t-pak.webp',
+    source: 'Фото пользователя',
+  },
+  kokteylMolochnyyAss210gTba1: {
+    name: 'Коктейли молочные 210г ТБА',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kokteyl-molochnyy-ass-210g-tba-1.webp',
+    source: 'Фото пользователя',
+  },
+  kokteylMolochnyyAss210gTba2: {
+    name: 'Коктейли молочные 210г ТБА',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kokteyl-molochnyy-ass-210g-tba-2.webp',
+    source: 'Фото пользователя',
+  },
+  kokteylMolochnyyFrutonyaAss200mlTPak: {
+    name: 'Коктейль молочный ФрутоНяня в асс 200мл т/пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/kokteyl-molochnyy-frutonya-ass-200ml-t-pak.webp',
+    source: 'Фото пользователя',
+  },
+  produktKmAktimunoKidsAss95gPBut: {
+    name: 'Продукт к/м Актимуно Кидс в асс 95г п/бут',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-km-aktimuno-kids-ass-95g-p-but.webp',
+    source: 'Фото пользователя',
+  },
+  bifidoproduktBifidinAss200gPlSt: {
+    name: 'Бифидопродукт Бифидин в асс 200г пл/ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/bifidoprodukt-bifidin-ass-200g-pl-st.webp',
+    source: 'Фото пользователя',
+  },
+  produktKmBellaktBiolaktAssDP210g: {
+    name: 'Продукт к/м Беллакт Биолакт в асс д/п 210г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-km-bellakt-biolakt-ass-dp-210g.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtPitevoyRastishka90190gPBut: {
+    name: 'Йогурт питьевой Растишка 90/190г п/бут',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-pitevoy-rastishka-90-190g-p-but.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtBellaktAssDP210gTba: {
+    name: 'Йогурт Беллакт в асс д/п 210г ТБА',
+    src:
+      import.meta.env.BASE_URL + 'products/yogurt-bellakt-ass-dp-210g-tba.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtTvorozhkiBellaktDlyaDeteyPlSt100g: {
+    name: 'Йогурты/творожки Беллакт для детей пл.ст. 100г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-tvorozhki-bellakt-dlya-detey-pl-st-100g.webp',
+    source: 'Фото пользователя',
+  },
+  tvorogRogachevOt6MesyatsevDo3Let100g: {
+    name: 'Творог Рогачевъ от 6 месяцев до 3 лет 100г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/tvorog-rogachev-ot-6-mesyatsev-do-3-let-100g.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtRastishkaAss70gPlSt: {
+    name: 'Йогурт Растишка 70г пл.ст.',
+    src:
+      import.meta.env.BASE_URL + 'products/yogurt-rastishka-ass-70g-pl-st.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtRastishkaAss115116gPlSt: {
+    name: 'Йогурт Растишка 115-116г пл.ст.',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-rastishka-ass-115-116g-pl-st.webp',
+    source: 'Фото пользователя',
+  },
+  desertFrutonyaFrutoKidsAss90g: {
+    name: 'Десерт ФрутоНяня/ФрутоKids в асс 90г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/desert-frutonya-frutokids-ass-90g.webp',
+    source: 'Фото пользователя',
+  },
+  pureFixikiMashaMedved85gDoyPak: {
+    name: 'Пюре Фиксики/Маша и Медведь 85г дой-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/pure-fixiki-masha-i-medved-85g-doy-pak.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtBabushkinaKrinkaAssDP300gPBut: {
+    name: 'Йогурт Бабушкина крынка в асс д/п 300г п/бут',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-babushkina-krinka-ass-dp-300g-p-but.webp',
     source: 'Фото пользователя',
   },
 }
