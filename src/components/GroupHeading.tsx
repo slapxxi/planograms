@@ -89,15 +89,20 @@ let GroupHeading = (props: Props) => {
         ))}
       </div>
       {selectionCount > 0 ? (
-        <button
-          aria-label={`Сбросить выделение: ${group.title}`}
-          className="ml-auto flex size-10 items-center justify-center rounded-[4px] text-(--control-text) transition-colors hover:bg-(--control-hover)"
-          onClick={onResetSelection}
-          title={`Сбросить выделение (${selectionCount})`}
-          type="button"
-        >
-          {resetSelectionIcon}
-        </button>
+        <>
+          <span className="ml-auto text-[13px] text-(--muted-text)">
+            Выделено вручную: {selectionCount}
+          </span>
+          <button
+            aria-label={`Сбросить выделение: ${group.title}`}
+            className="flex size-10 items-center justify-center rounded-[4px] text-(--control-text) transition-colors hover:bg-(--control-hover)"
+            onClick={onResetSelection}
+            title={`Сбросить выделение (${selectionCount})`}
+            type="button"
+          >
+            {resetSelectionIcon}
+          </button>
+        </>
       ) : null}
     </div>
   )

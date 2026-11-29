@@ -51,8 +51,14 @@ export function useSearchSubmission() {
 export function useCollapsedGroupsState() {
   const [collapsedGroups, setCollapsedGroups] =
     useState<Set<string>>(readCollapsedGroups)
-  useEffect(() => writeCollapsedGroups(collapsedGroups), [collapsedGroups])
-  return [collapsedGroups, setCollapsedGroups] as const
+  const [collapsePreview, setCollapsePreview] = useState(false)
+
+  useEffect(() => {
+    if (collapsePreview) return
+    writeCollapsedGroups(collapsedGroups)
+  }, [collapsePreview, collapsedGroups])
+
+  return [collapsedGroups, setCollapsedGroups, setCollapsePreview] as const
 }
 
 export function useGroupViewsState() {
@@ -164,17 +170,24 @@ export function useCellReveal(options: CellRevealOptions) {
 type SearchPreviewOptions = {
   collapsedGroups: Set<string>
   revealCell: (result: SearchResult, focus?: boolean) => void
+  setCollapsePreview: (previewing: boolean) => void
   setCollapsedGroups: Dispatch<SetStateAction<Set<string>>>
 }
 
 export function useSearchPreview(options: SearchPreviewOptions) {
-  const { collapsedGroups, revealCell, setCollapsedGroups } = options
+  const {
+    collapsedGroups,
+    revealCell,
+    setCollapsePreview,
+    setCollapsedGroups,
+  } = options
   const [hoveredNumber, setHoveredNumber] = useState<number | null>(null)
   const [hoveredNumbers, setHoveredNumbers] = useState<Set<number>>(new Set())
   const snapshotRef = useRef<Set<string> | null>(null)
 
   const capturePreview = () => {
     if (!snapshotRef.current) snapshotRef.current = new Set(collapsedGroups)
+    setCollapsePreview(true)
   }
 
   const showPreview = (result: SearchResult, matches: SearchResult[]) => {
@@ -185,6 +198,7 @@ export function useSearchPreview(options: SearchPreviewOptions) {
   }
 
   const restorePreview = () => {
+    setCollapsePreview(false)
     setHoveredNumber(null)
     setHoveredNumbers(new Set())
     const snapshot = snapshotRef.current
@@ -193,20 +207,25 @@ export function useSearchPreview(options: SearchPreviewOptions) {
   }
 
   const clearPreview = () => {
+    setCollapsePreview(false)
     snapshotRef.current = null
     setHoveredNumber(null)
     setHoveredNumbers(new Set())
   }
 
-  const commitPreview = (result: SearchResult) => {
-    const snapshot = snapshotRef.current
+  const commitPreview = (matches: SearchResult[]) => {
+    setCollapsePreview(false)
     snapshotRef.current = null
     setHoveredNumber(null)
     setHoveredNumbers(new Set())
-    if (!snapshot) return
-    const next = new Set(snapshot)
-    next.delete(result.groupId)
-    setCollapsedGroups(next)
+    const matchedGroupIds = new Set(matches.map((match) => match.groupId))
+    setCollapsedGroups(
+      new Set(
+        groups
+          .filter((group) => !matchedGroupIds.has(group.id))
+          .map((group) => group.id),
+      ),
+    )
   }
 
   const handleHoverChange = (

@@ -47,7 +47,8 @@ let App = () => {
     submitted,
   } = useSearchSubmission()
   const [resultsVisible, setResultsVisible] = useState(false)
-  const [collapsedGroups, setCollapsedGroups] = useCollapsedGroupsState()
+  const [collapsedGroups, setCollapsedGroups, setCollapsePreview] =
+    useCollapsedGroupsState()
   const [views, setViews] = useGroupViewsState()
   const [recentQueries, setRecentQueries] = useRecentQueriesState()
   const {
@@ -83,6 +84,7 @@ let App = () => {
   } = useSearchPreview({
     collapsedGroups,
     revealCell,
+    setCollapsePreview,
     setCollapsedGroups,
   })
 
@@ -164,7 +166,7 @@ let App = () => {
 
   const selectResult = (result: SearchResult, value = result.name) => {
     setSubmission(true)
-    commitPreview(result)
+    commitPreview(searchProducts(groups, value))
     setSearch({ query: value, selectedNumber: result.number })
     setResultsVisible(false)
     revealCell(result, true)
@@ -185,9 +187,10 @@ let App = () => {
       return
     }
 
-    clearPreview()
+    const valueResults = searchProducts(groups, value)
+    commitPreview(valueResults)
     setSearch({ query: value, selectedNumber: null })
-    const firstResult = searchProducts(groups, value)[0]
+    const firstResult = valueResults[0]
     if (firstResult) revealCell(firstResult)
   }
 
@@ -298,7 +301,7 @@ let App = () => {
           </div>
         </header>
 
-        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2">
+        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2 bg-(--app-bg) md:sticky md:top-16 md:z-[25] md:-mx-3 md:px-3 md:py-1.5">
           <p className="text-[13px] text-(--muted-text)">
             Позиций: {products.length} · Фейсов: {totalFaces}
           </p>
