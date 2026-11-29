@@ -1,5 +1,10 @@
 import { useState } from 'react'
-import { addRecentQuery } from '~/App.config'
+import {
+  addRecentQuery,
+  CLEAR_STORAGE_ICON,
+  COLLAPSE_ALL_ICON,
+  MODE_ICONS,
+} from '~/App.config'
 import {
   useCellReveal,
   useCellSizeState,
@@ -20,6 +25,7 @@ import ThemeSwitcher from '~/components/ThemeSwitcher'
 import { groups } from '~/data/planograms'
 import { useMediaQuery } from '~/hooks/useMediaQuery'
 import { DEFAULT_CELL_SIZE } from '~/lib/constants'
+import type { GroupView } from '~/lib/planogram'
 import type { SearchResult } from '~/lib/search'
 import {
   findResultByName,
@@ -173,6 +179,25 @@ let App = () => {
     if (result) handleSelect(result)
   }
 
+  const allCollapsed = groups.every((group) => collapsedGroups.has(group.id))
+  const allFaces = groups.every((group) => views[group.id] === 'faces')
+  const nextView: GroupView = allFaces ? 'cards' : 'faces'
+
+  const handleToggleAllViews = () => {
+    const nextViews: Record<string, GroupView> = {}
+    if (nextView === 'faces') {
+      for (const group of groups) nextViews[group.id] = 'faces'
+    }
+    setViews(nextViews)
+  }
+
+  const handleToggleAllGroups = () => {
+    clearPreview()
+    setCollapsedGroups(
+      allCollapsed ? new Set() : new Set(groups.map((group) => group.id)),
+    )
+  }
+
   const handleClearStorage = () => {
     resetSubmission()
     restorePreview()
@@ -216,20 +241,51 @@ let App = () => {
           <div className="flex flex-wrap items-center gap-2">
             <CellSizeSwitcher onChange={setCellSize} size={cellSize} />
             <button
-              className="rounded-xs border border-(--border) bg-(--surface) px-3 py-2 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-2 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleClearStorage}
               title="Удалить сохранённые настройки интерфейса"
               type="button"
             >
+              {CLEAR_STORAGE_ICON}
               Очистить хранилище
             </button>
             <ThemeSwitcher onChange={setTheme} theme={theme} />
           </div>
         </header>
 
-        <p className="mt-3.5 mb-5 text-[13px] text-(--muted-text)">
-          Позиций: {products.length} · Фейсов: {totalFaces}
-        </p>
+        <div className="mt-3.5 mb-5 flex flex-wrap items-center justify-between gap-2">
+          <p className="text-[13px] text-(--muted-text)">
+            Позиций: {products.length} · Фейсов: {totalFaces}
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-1.5 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              onClick={handleToggleAllViews}
+              title={
+                allFaces
+                  ? 'Показать названия во всех таблицах'
+                  : 'Показать фейсы во всех таблицах'
+              }
+              type="button"
+            >
+              {MODE_ICONS[nextView]}
+              {nextView === 'faces' ? 'Фейсы' : 'Названия'}
+            </button>
+            <button
+              className="inline-flex items-center gap-1.5 rounded-xs bg-(--surface) px-3 py-1.5 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              onClick={handleToggleAllGroups}
+              title={
+                allCollapsed ? 'Развернуть все таблицы' : 'Свернуть все таблицы'
+              }
+              type="button"
+            >
+              <span className={allCollapsed ? 'rotate-180' : ''}>
+                {COLLAPSE_ALL_ICON}
+              </span>
+              {allCollapsed ? 'Развернуть все' : 'Свернуть все'}
+            </button>
+          </div>
+        </div>
 
         <HorizontalPlanogram
           cellSize={cellSize}

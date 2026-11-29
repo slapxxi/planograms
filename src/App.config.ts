@@ -1,3 +1,5 @@
+import { createElement } from 'react'
+import type { ReactNode } from 'react'
 import { groups, numberProducts } from '~/data/planograms'
 import type { CellSize } from '~/lib/constants'
 import { CELL_SIZES, DEFAULT_CELL_SIZE, STORAGE_KEYS } from '~/lib/constants'
@@ -19,6 +21,45 @@ const STATE_RADIX = 36
 const STATE_TOKEN_PATTERN = /^[0-9a-z]+$/i
 const RECENT_QUERY_LIMIT = 3
 const FOCUS_VIEWPORT_RATIO = 0.42
+
+const iconProps = {
+  'aria-hidden': true,
+  className: 'size-4 shrink-0',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeLinecap: 'round',
+  strokeLinejoin: 'round',
+  strokeWidth: 1.6,
+  viewBox: '0 0 24 24',
+} as const
+
+export const CLEAR_STORAGE_ICON = createElement(
+  'svg',
+  iconProps,
+  createElement('path', { d: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13' }),
+  createElement('path', { d: 'M10 11v6M14 11v6' }),
+)
+
+export const COLLAPSE_ALL_ICON = createElement(
+  'svg',
+  iconProps,
+  createElement('path', { d: 'm6 9 6 6 6-6' }),
+)
+
+export const MODE_ICONS: Record<GroupView, ReactNode> = {
+  cards: createElement(
+    'svg',
+    iconProps,
+    createElement('path', { d: 'M4 6h16M4 12h10M4 18h16' }),
+  ),
+  faces: createElement(
+    'svg',
+    iconProps,
+    createElement('rect', { height: 14, rx: 1, width: 5, x: 3, y: 5 }),
+    createElement('rect', { height: 14, rx: 1, width: 5, x: 9.5, y: 5 }),
+    createElement('rect', { height: 14, rx: 1, width: 5, x: 16, y: 5 }),
+  ),
+}
 
 export function updateUrlParams(update: (params: URLSearchParams) => void) {
   const params = new URLSearchParams(window.location.search)

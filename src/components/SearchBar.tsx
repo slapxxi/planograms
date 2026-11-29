@@ -99,7 +99,7 @@ let SearchBar = (props: Props) => {
   const form = (
     <form className="flex items-center gap-2" onSubmit={handleSubmit}>
       <div
-        className="flex h-10 min-w-0 flex-1 items-center gap-2 rounded-[2px] border border-(--border) bg-(--surface) px-2 active:bg-(--control-hover) focus-within:border-sky-400/60 focus-within:shadow-[0_0_0_1px_rgba(56,189,248,0.25),0_0_8px_rgba(56,189,248,0.2)]"
+        className="flex h-10 min-w-0 flex-1 items-center gap-2 rounded-[2px] bg-(--surface) px-2 active:bg-(--control-hover) focus-within:shadow-[0_0_0_1px_rgba(56,189,248,0.25),0_0_8px_rgba(56,189,248,0.2)]"
         onClick={isMobile ? () => inputRef.current?.focus() : undefined}
       >
         <svg
@@ -138,7 +138,7 @@ let SearchBar = (props: Props) => {
       {!isMobile && query ? (
         <button
           aria-label="Очистить поиск"
-          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] border border-(--border) bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
+          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
           onClick={() => onQueryChange('')}
           onMouseDown={(event) => event.preventDefault()}
           type="button"
@@ -149,7 +149,7 @@ let SearchBar = (props: Props) => {
       {isMobile && expanded ? (
         <button
           aria-label="Закрыть поиск"
-          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] border border-(--border) bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
+          className="flex size-10 shrink-0 items-center justify-center rounded-[2px] bg-(--surface) text-(--muted-text) hover:bg-(--control-hover)"
           onClick={() => closeSearch()}
           onMouseDown={(event) => event.preventDefault()}
           type="button"

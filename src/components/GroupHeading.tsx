@@ -43,7 +43,7 @@ let GroupHeading = (props: Props) => {
       <button
         aria-expanded={!collapsed}
         aria-label={`${collapsed ? 'Развернуть' : 'Свернуть'} таблицу: ${group.title}`}
-        className={`flex size-7 items-center justify-center rounded-[2px] border border-[color:var(--border)] transition-colors ${collapsed ? 'bg-(--control-active-bg) text-(--control-active-text)' : 'text-(--control-text) hover:bg-(--control-hover)'}`}
+        className={`flex size-7 items-center justify-center rounded-[2px] transition-colors ${collapsed ? 'bg-(--control-active-bg) text-(--control-active-text)' : 'text-(--control-text) hover:bg-(--control-hover)'}`}
         onClick={onToggle}
         title={`${collapsed ? 'Развернуть' : 'Свернуть'} таблицу: ${group.title}`}
         type="button"
@@ -70,7 +70,7 @@ let GroupHeading = (props: Props) => {
           <button
             aria-label={item.label}
             aria-pressed={view === item.id}
-            className={`flex size-7 items-center justify-center rounded-[2px] border border-[color:var(--border)] transition-colors ${view === item.id ? 'bg-(--control-active-bg) text-(--control-active-text)' : 'text-(--control-text) hover:bg-(--control-hover)'}`}
+            className={`flex size-7 items-center justify-center rounded-[2px] transition-colors ${view === item.id ? 'bg-(--control-active-bg) text-(--control-active-text)' : 'text-(--control-text) hover:bg-(--control-hover)'}`}
             key={item.id}
             onClick={() => onViewChange(item.id)}
             title={item.label}
@@ -83,7 +83,7 @@ let GroupHeading = (props: Props) => {
       {selectionCount > 0 ? (
         <button
           aria-label={`Сбросить выделение: ${group.title}`}
-          className="ml-auto flex size-7 items-center justify-center rounded-[2px] border border-[color:var(--border)] text-(--control-text) transition-colors hover:bg-(--control-hover)"
+          className="ml-auto flex size-7 items-center justify-center rounded-[2px] text-(--control-text) transition-colors hover:bg-(--control-hover)"
           onClick={onResetSelection}
           title={`Сбросить выделение (${selectionCount})`}
           type="button"
