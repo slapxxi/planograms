@@ -17,7 +17,7 @@ type Props = {
   matchedNumbers: Set<number>
   manualSelectedNumbers: Set<number>
   onToggleManualSelection: (number: number) => void
-  searching: boolean
+  muting: boolean
   selectedNumber: number | null
 }
 
@@ -29,7 +29,7 @@ let ShelfRow = (props: Props) => {
     matchedNumbers,
     manualSelectedNumbers,
     onToggleManualSelection,
-    searching,
+    muting,
     selectedNumber,
   } = props
 
@@ -38,12 +38,13 @@ let ShelfRow = (props: Props) => {
       <div className="flex" style={shelfStyle(shelf, cellSize)}>
         {shelf.products.map(({ product, number }, index) => {
           const showFaces = view === 'faces' && Boolean(firstImage(product))
-          const matched = matchedNumbers.has(number)
           const manualSelected = manualSelectedNumbers.has(number)
+          const matched = matchedNumbers.has(number) || manualSelected
           const selected = selectedNumber === number || manualSelected
           const highlightClass = getHighlightClass({
             matched,
-            searching,
+            manualSelected,
+            muting,
             selected,
           })
           const paddingClass = getPaddingClass(showFaces, cellSize)

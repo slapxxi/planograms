@@ -86,8 +86,8 @@ let HorizontalPlanogram = (props: Props) => {
                       key={index}
                       matchedNumbers={matchedNumbers}
                       manualSelectedNumbers={manualSelectedNumbers}
+                      muting={searching || manualCount > 0}
                       onToggleManualSelection={onToggleManualSelection}
-                      searching={searching}
                       selectedNumber={selectedNumber}
                       shelf={shelf}
                       view={view}

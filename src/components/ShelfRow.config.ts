@@ -20,10 +20,14 @@ export const facePadding: Record<CellSize, string> = {
 
 export function getHighlightClass(args: {
   matched: boolean
-  searching: boolean
+  manualSelected: boolean
+  muting: boolean
   selected: boolean
 }) {
-  if (!args.matched) return args.searching ? 'opacity-40' : ''
+  if (!args.matched) return args.muting ? 'opacity-40' : ''
+  if (args.manualSelected) {
+    return 'cell-selected z-10 outline-2 outline-dashed outline-(--group-accent) outline-offset-2'
+  }
   return args.selected
     ? 'cell-selected z-10 outline-2 outline-(--group-accent) outline-offset-2'
     : 'outline-1 outline-(--group-accent) outline-offset-2'
