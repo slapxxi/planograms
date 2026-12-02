@@ -2576,14 +2576,16 @@ export const groups: Group[] = [
             images: ['cheeseBabushkinaKrinkaBelorusskoeZoloto180'],
           },
           {
-            name: 'Сыр ТМ"Бабушкина крынка" Могучий Лев с ароматом топленого молока 45% 180 г флоу-пак',
+            name: 'Сыр ТМ Бабушкина крынка Могучий Лев с ароматом топленого молока 45% 180 г флоу-пак',
             faces: 1,
             faceSpan: 1.0625,
+            images: ['cheeseBabushkinaKrinkaMoguchiyLev180'],
           },
           {
             name: 'Сыр Альгерд Гауда GRAND 45% 250 г флоу-пак',
             faces: 1,
             faceSpan: 1.25,
+            images: ['cheeseAlgerdGaudaGrand250'],
           },
           {
             name: 'Сыр Альгерд Монарх 45% 250 г флоу-пак',

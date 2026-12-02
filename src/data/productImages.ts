@@ -387,6 +387,8 @@ export type ProductImageKey =
   | 'cheeseBabushkinaKrinkaSlavyanskiy180'
   | 'cheeseBabushkinaKrinkaBelorusskoeZoloto180'
   | 'cheesePresidentLeGrenierExtraFondant200'
+  | 'cheeseBabushkinaKrinkaMoguchiyLev180'
+  | 'cheeseAlgerdGaudaGrand250'
 
 export type ProductImage = {
   name: string
@@ -2834,6 +2836,21 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-president-le-grenier-extra-fondant-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseBabushkinaKrinkaMoguchiyLev180: {
+    name: 'Сыр ТМ Бабушкина крынка Могучий Лев с ароматом топленого молока 45% 180 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krinka-moguchiy-lev-180g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseAlgerdGaudaGrand250: {
+    name: 'Сыр Альгерд Гауда GRAND 45% 250 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL + 'products/cheese-algerd-gauda-grand-250g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
