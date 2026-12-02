@@ -2543,31 +2543,37 @@ export const groups: Group[] = [
             name: 'Сыр Молочный мир Легкий 20% 200 г флоу-пак',
             faces: 1,
             faceSpan: 1.275,
+            images: ['cheeseMolochnyyMirLegkiy200'],
           },
           {
             name: 'Сыр Молочный мир Российский особый 50% 200 г полимул',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseMolochnyyMirRossiyskiyOsobyy200'],
           },
           {
-            name: 'Сыр Молочный мир Тыльзитер 45% 200 г полимул',
+            name: 'Сыр Молочный мир Тильзитер 45% 200 г полимул',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseMolochnyyMirTilziter200'],
           },
           {
             name: 'Сыр Молочный мир Голландский Премиум 45% 200 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseMolochnyyMirGollandskiyPremium200'],
           },
           {
-            name: 'Сыр ТМ"Бабушкина крынка" Славянский 50% 180 г полимул',
+            name: 'Сыр Бабушкина крынка Славянский 50% 180 г полим уп',
             faces: 1,
             faceSpan: 0.6875,
+            images: ['cheeseBabushkinaKrinkaSlavyanskiy180'],
           },
           {
-            name: 'Сыр ТМ"Бабушкина крынка" Белорусское золото 45% 180 г флоу-пак',
+            name: 'Сыр ТМ Бабушкина крынка Белорусское золото 45% 180 г флоу-пак',
             faces: 1,
             faceSpan: 1.0625,
+            images: ['cheeseBabushkinaKrinkaBelorusskoeZoloto180'],
           },
           {
             name: 'Сыр ТМ"Бабушкина крынка" Могучий Лев с ароматом топленого молока 45% 180 г флоу-пак',
@@ -2600,7 +2606,7 @@ export const groups: Group[] = [
             faceSpan: 0.875,
           },
           {
-            name: 'Сыр Славянские традиции Тыльзитер 45% 200 г флоу-пак',
+            name: 'Сыр Славянские традиции Тильзитер 45% 200 г флоу-пак',
             faces: 1,
             faceSpan: 0.875,
           },
@@ -3246,9 +3252,10 @@ export const groups: Group[] = [
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр мягкий President Le Crenier Extra Fondant с бел плюс 60% 200 г булмул',
+            name: 'Сыр мягкий President Le Grenier Extra Fondant с бел плюс 60% 200 г бум уп',
             faces: 1,
             faceSpan: 1.75,
+            images: ['cheesePresidentLeGrenierExtraFondant200'],
           },
           {
             name: 'Крем-сыр Chasse Piese Без с пустой плесенью 70 г полимул',

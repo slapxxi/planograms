@@ -380,6 +380,13 @@ export type ProductImageKey =
   | 'cheeseMolochnyyMirActiveLifeBezlaktoznyy200'
   | 'cheeseMolochnyyMirSlivochnyy200'
   | 'cheeseMolochnyyMirSmetankovyy200'
+  | 'cheeseMolochnyyMirLegkiy200'
+  | 'cheeseMolochnyyMirRossiyskiyOsobyy200'
+  | 'cheeseMolochnyyMirTilziter200'
+  | 'cheeseMolochnyyMirGollandskiyPremium200'
+  | 'cheeseBabushkinaKrinkaSlavyanskiy180'
+  | 'cheeseBabushkinaKrinkaBelorusskoeZoloto180'
+  | 'cheesePresidentLeGrenierExtraFondant200'
 
 export type ProductImage = {
   name: string
@@ -2714,8 +2721,7 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
   cheeseKantaliYasBelous200: {
     name: 'Сыр Кантали Ясь Белоус фас 30% 200 г',
     src:
-      import.meta.env.BASE_URL +
-      'products/cheese-kantali-yas-belous-200g.webp',
+      import.meta.env.BASE_URL + 'products/cheese-kantali-yas-belous-200g.webp',
     source:
       'https://green-dostavka.by/product/syr-kantali-yas-belous-fas-30percent-200-g-up-1602003',
   },
@@ -2774,5 +2780,61 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/cheese-molochnyy-mir-smetankovyy-200g.webp',
     source:
       'https://wolt.com/ru/kaz/almaty/venue/belorusskiye-producty-1-tole-bi/items/menucategory-31',
+  },
+  cheeseMolochnyyMirLegkiy200: {
+    name: 'Сыр Молочный мир Легкий 20% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-legkiy-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMolochnyyMirRossiyskiyOsobyy200: {
+    name: 'Сыр Молочный мир Российский особый 50% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-rossiyskiy-osobyy-200g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-rossijskij-osobyj-porc-50percent-200g-molochnyj-mir-1624043',
+  },
+  cheeseMolochnyyMirTilziter200: {
+    name: 'Сыр Молочный мир Тильзитер 45% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-tilziter-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMolochnyyMirGollandskiyPremium200: {
+    name: 'Сыр Молочный мир Голландский Премиум 45% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-gollandskiy-premium-200g.webp',
+    source:
+      'https://wolt.com/ru/kaz/almaty/venue/belorusskiye-producty-1-tole-bi/items/menucategory-31',
+  },
+  cheeseBabushkinaKrinkaSlavyanskiy180: {
+    name: 'Сыр Бабушкина крынка Славянский 50% 180 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krinka-slavyanskiy-180g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseBabushkinaKrinkaBelorusskoeZoloto180: {
+    name: 'Сыр ТМ Бабушкина крынка Белорусское золото 45% 180 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krinka-belorusskoe-zoloto-180g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePresidentLeGrenierExtraFondant200: {
+    name: 'Сыр мягкий President Le Grenier Extra Fondant с бел плюс 60% 200 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-president-le-grenier-extra-fondant-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
 }
