@@ -2470,62 +2470,74 @@ export const groups: Group[] = [
       {
         products: [
           {
-            name: 'Сыр Беловежские сыры Чайная Роза с малиной и ароматом прованск 45% 200 г флоу-пак',
+            name: 'Сыр Беловежские сыры Чайная Роза с малиной и ароматом просекко 45% 200 г флоу-пак',
             faces: 1,
             faceSpan: 0.875,
+            images: ['cheeseBelovezhskieChaynayaRozaMalinaProsekko200'],
           },
           {
-            name: 'Сыр Ясь Белоус Тюлькатский 45% фас 200 г полимул',
+            name: 'Сыр Тильзитский 45% фас 200 г ТМ Ясь Белоус',
             faces: 1,
+            images: ['cheeseYasBelousTilzitsky200'],
           },
           {
-            name: 'Сыр Ясь Белоус Белорусское золото 45% фас 200 г полимул',
+            name: 'Сыр Ясь Белоус Белорусское золото 45% фас 200 г',
             faces: 1,
+            images: ['cheeseYasBelousBelorusskoeZoloto200'],
           },
           {
-            name: 'Сыр Ясь Белоус Российский молодой 50% фас 200 г полимул',
-            faces: 1,
-            faceSpan: 0.9375,
-          },
-          {
-            name: 'Сыр Ясь Белоус Кантали 30% фас 200 г полимул',
+            name: 'Сыр Ясь Белоус Российский молодой 50% фас 200 г',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseYasBelousRossiyskiyMolodoy200'],
+          },
+          {
+            name: 'Сыр Кантали Ясь Белоус фас 30% 200 г',
+            faces: 1,
+            faceSpan: 0.9375,
+            images: ['cheeseKantaliYasBelous200'],
           },
           {
             name: 'Сыр DANKE Костромской традиционный 45% 180 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseDankeKostromskoyTraditsionnyy180'],
           },
           {
             name: 'Сыр DANKE Герцог с пажитником 45% 180 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseDankeGercogPazhitnik180'],
           },
           {
-            name: 'Сыр Экспорта Финес Чиз с кукурузом и луком 35% 165 г флоу-пак',
+            name: 'Сыр EXPONENTA Фитнес Чиз с кунжутом и льном 35% 165 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseExponentaFitnesKunzhutLen165'],
           },
           {
-            name: 'Сыр Экспорта Финес Чиз с паприкой и морковью 35% фас 165 г флоу-пак',
+            name: 'Сыр EXPONENTA Фитнес Чиз с паприкой и морковью 35% 165 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseExponentaFitnesPaprikaMorkov165'],
           },
           {
-            name: 'Сыр Молочный мир Active Life безлактоз 45% 200 г полимул',
+            name: 'Сыр Молочный мир Active Life безлактозный 45% 200 г',
             faces: 1,
             faceSpan: 1.25,
+            images: ['cheeseMolochnyyMirActiveLifeBezlaktoznyy200'],
           },
           {
             name: 'Сыр Молочный мир Сливочный 50% 200 г полимул',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseMolochnyyMirSlivochnyy200'],
           },
           {
             name: 'Сыр Молочный мир Сметанковый 50% 200 г флоу-пак',
             faces: 1,
             faceSpan: 0.9375,
+            images: ['cheeseMolochnyyMirSmetankovyy200'],
           },
           {
             name: 'Сыр Молочный мир Легкий 20% 200 г флоу-пак',

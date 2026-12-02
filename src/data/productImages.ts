@@ -368,6 +368,18 @@ export type ProductImageKey =
   | 'desertFrutonyaFrutoKidsAss90g'
   | 'pureFixikiMashaMedved85gDoyPak'
   | 'yogurtBabushkinaKrinkaAssDP300gPBut'
+  | 'cheeseBelovezhskieChaynayaRozaMalinaProsekko200'
+  | 'cheeseYasBelousTilzitsky200'
+  | 'cheeseYasBelousBelorusskoeZoloto200'
+  | 'cheeseYasBelousRossiyskiyMolodoy200'
+  | 'cheeseKantaliYasBelous200'
+  | 'cheeseDankeKostromskoyTraditsionnyy180'
+  | 'cheeseDankeGercogPazhitnik180'
+  | 'cheeseExponentaFitnesKunzhutLen165'
+  | 'cheeseExponentaFitnesPaprikaMorkov165'
+  | 'cheeseMolochnyyMirActiveLifeBezlaktoznyy200'
+  | 'cheeseMolochnyyMirSlivochnyy200'
+  | 'cheeseMolochnyyMirSmetankovyy200'
 
 export type ProductImage = {
   name: string
@@ -2666,5 +2678,101 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       import.meta.env.BASE_URL +
       'products/yogurt-babushkina-krinka-ass-dp-300g-p-but.webp',
     source: 'Фото пользователя',
+  },
+  cheeseBelovezhskieChaynayaRozaMalinaProsekko200: {
+    name: 'Сыр Беловежские сыры Чайная Роза с малиной и ароматом просекко 45% 200г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-belovezhskie-chaynaya-roza-malina-prosekko-200g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-chajnaya-roza-s-malinoj-i-aromatom-prosekko-fas-45percent-200-g-1612824',
+  },
+  cheeseYasBelousTilzitsky200: {
+    name: 'Сыр Тильзитский 45% фас 200 г ТМ Ясь Белоус',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-yas-belous-tilzitsky-200g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-tilzitskij-45percent-fas-200-g-tm-yas-belous-1622601',
+  },
+  cheeseYasBelousBelorusskoeZoloto200: {
+    name: 'Сыр Ясь Белоус Белорусское золото 45% фас 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-yas-belous-belorusskoe-zoloto-200g.webp',
+    source:
+      'https://arbuz.kz/ru/almaty/catalog/item/333722-syr_yas_belous_belorusskoe_zoloto_45_200_g',
+  },
+  cheeseYasBelousRossiyskiyMolodoy200: {
+    name: 'Сыр Ясь Белоус Российский молодой 50% фас 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-yas-belous-rossiyskiy-molodoy-200g.webp',
+    source:
+      'https://arbuz.kz/ru/almaty/catalog/item/290713-syr_yas_belous_rossiiskii_molodoi_s_m_d_zh_50_fas_200_g',
+  },
+  cheeseKantaliYasBelous200: {
+    name: 'Сыр Кантали Ясь Белоус фас 30% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-kantali-yas-belous-200g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-kantali-yas-belous-fas-30percent-200-g-up-1602003',
+  },
+  cheeseDankeKostromskoyTraditsionnyy180: {
+    name: 'Сыр DANKE Костромской традиционный 45% 180 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-kostromskoy-traditsionnyy-180g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-kostromskoj-tradicionnyj-danke-fas-45percent-1474366',
+  },
+  cheeseDankeGercogPazhitnik180: {
+    name: 'Сыр DANKE Герцог с пажитником 45% 180 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-gercog-pazhitnik-180g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-danke-gercog-s-pazhitnikov-fas-45percent-pplenka-gaz-1548348',
+  },
+  cheeseExponentaFitnesKunzhutLen165: {
+    name: 'Сыр EXPONENTA Фитнес Чиз с кунжутом и льном 35% 165 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-exponenta-fitnes-kunzhut-len-165g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-exponenta-fitnes-chiz-s-kunzhutom-i-lnom-35percent-165-g-pplenka-gaz-1620843',
+  },
+  cheeseExponentaFitnesPaprikaMorkov165: {
+    name: 'Сыр EXPONENTA Фитнес Чиз с паприкой и морковью 35% 165 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-exponenta-fitnes-paprika-morkov-165g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-exponenta-fitnes-chiz-s-paprikoj-i-morkovyu-35percent-1621703',
+  },
+  cheeseMolochnyyMirActiveLifeBezlaktoznyy200: {
+    name: 'Сыр Молочный мир Active Life безлактозный 45% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-active-life-bezlaktoznyy-200g.webp',
+    source:
+      'https://green-dostavka.by/product/syr-bezlaktoznyj-active-life-molochnyj-mir-fas-45percent-up-mm-1549114',
+  },
+  cheeseMolochnyyMirSlivochnyy200: {
+    name: 'Сыр Молочный мир Сливочный 50% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-slivochnyy-200g.webp',
+    source:
+      'https://wolt.com/ru/kaz/almaty/venue/belorusskiye-producty-1-tole-bi/items/menucategory-31',
+  },
+  cheeseMolochnyyMirSmetankovyy200: {
+    name: 'Сыр Молочный мир Сметанковый 50% 200 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-smetankovyy-200g.webp',
+    source:
+      'https://wolt.com/ru/kaz/almaty/venue/belorusskiye-producty-1-tole-bi/items/menucategory-31',
   },
 }
