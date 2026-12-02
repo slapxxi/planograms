@@ -115,10 +115,11 @@ let ProductTooltip = (props: Props) => {
     }
   }
 
-  const hasTooltip = images.length > 0
+  const hasImages = images.length > 0
+  const hasTooltip = hasImages || number !== undefined
   const backgroundSrc = images[0]?.src
   const span = product.faceSpan ?? product.faces
-  if (!hasTooltip && number === undefined) return <>{children}</>
+  if (!hasTooltip) return <>{children}</>
 
   const numberLabel = number === undefined ? '' : `${number}. `
 
@@ -135,11 +136,7 @@ let ProductTooltip = (props: Props) => {
       <button
         aria-describedby={hasTooltip && open ? tooltipId : undefined}
         aria-expanded={hasTooltip ? open : undefined}
-        aria-label={
-          hasTooltip
-            ? `${numberLabel}Показать фото: ${product.name}`
-            : `Ячейка ${number}`
-        }
+        aria-label={`${numberLabel}${hasImages ? 'Показать фото' : 'Показать информацию'}: ${product.name}`}
         className={`relative isolate scroll-mt-16 touch-manipulation overflow-hidden text-left select-none [-webkit-touch-callout:none] ${hasTooltip ? 'cursor-help' : ''} ${className}`}
         data-cell-number={number}
         onClick={handleClick}
@@ -197,27 +194,31 @@ let ProductTooltip = (props: Props) => {
             <p className="mb-2 text-xs font-medium leading-snug text-(--app-text)">
               {product.name}
             </p>
-            <p className="mb-2 text-[11px] leading-none text-(--muted-text)">
+            <p
+              className={`text-[11px] leading-none text-(--muted-text) ${hasImages ? 'mb-2' : ''}`}
+            >
               Фейсы: {product.faces} · {formatCm(faceSpanToCm(span))} см
             </p>
-            <div className="flex flex-wrap gap-3">
-              {images.map((image) => (
-                <figure
-                  className="m-0 flex min-w-0 flex-1 basis-32 flex-col items-center gap-2"
-                  key={image.src}
-                >
-                  <img
-                    alt={image.name}
-                    className="max-h-40 w-full rounded-[2px] border border-[color:var(--border-subtle)] object-contain"
-                    draggable={false}
-                    src={image.src}
-                  />
-                  <figcaption className="text-center text-xs leading-snug text-(--muted-text)">
-                    {image.name}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+            {hasImages ? (
+              <div className="flex flex-wrap gap-3">
+                {images.map((image) => (
+                  <figure
+                    className="m-0 flex min-w-0 flex-1 basis-32 flex-col items-center gap-2"
+                    key={image.src}
+                  >
+                    <img
+                      alt={image.name}
+                      className="max-h-40 w-full rounded-[2px] border border-[color:var(--border-subtle)] object-contain"
+                      draggable={false}
+                      src={image.src}
+                    />
+                    <figcaption className="text-center text-xs leading-snug text-(--muted-text)">
+                      {image.name}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            ) : null}
           </div>,
           document.body,
         )}
