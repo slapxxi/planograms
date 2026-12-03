@@ -24,7 +24,7 @@ export function firstImage(product: Product) {
 }
 
 export function productUnits(product: Product) {
-  return Math.round(faceSpanToCm(product.faceSpan ?? product.faces))
+  return faceSpanToCm(product.faceSpan ?? product.faces)
 }
 
 export function shelfCm(shelf: NumberedShelf) {
@@ -35,7 +35,7 @@ export function shelfCm(shelf: NumberedShelf) {
 }
 
 export function shelfUnits(shelf: NumberedShelf) {
-  return Math.round(shelfCm(shelf))
+  return shelfCm(shelf)
 }
 
 export function cellWidth(

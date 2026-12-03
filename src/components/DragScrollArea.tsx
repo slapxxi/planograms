@@ -14,7 +14,7 @@ let DragScrollArea = (props: Props) => {
 
   return (
     <div
-      className={`drag-scroll grid auto-rows-fr overflow-x-auto ${dragging ? 'is-dragging' : ''} ${className}`}
+      className={`drag-scroll grid overflow-x-auto ${dragging ? 'is-dragging' : ''} ${className}`}
       data-name="DragScrollArea"
       onClickCapture={(event) =>
         controllerRef.current?.handleClickCapture(event)

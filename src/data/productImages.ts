@@ -507,6 +507,48 @@ export type ProductImageKey =
   | 'cheeseMyagkiyBonfestoRikottaMalina125'
   | 'cheeseMyagkiyBonfestoRikottaSolenaKaramel125'
   | 'cheeseMyagkiyBonfestoRikottaPersik125'
+  | 'cheesePolutverdyySvezaMotsarellaTertyy200'
+  | 'cheeseMyagkiySvezaMotsarellaMyagkiy150'
+  | 'cheeseMyagkiySvezaMotsarellaMini100'
+  | 'cheeseBonfestoMotsarella12Sharikov100'
+  | 'cheeseGalbaniMotsarella125'
+  | 'cheeseMyagkiyBonfestoBalanceMotsarellaMaxi100'
+  | 'cheeseMyagkiyBonfestoBalanceMotsarellaMini100'
+  | 'cheesePolutverdyyVerhniyLugMotsarellaDlyaPitstsyNarez200'
+  | 'cheeseKolbasnyyLaskovoeLetoMinchankaKopchPlavlen1Kg'
+  | 'cheeseKolbasnyyLaskovoeLetoMinchankaKopchenyyPlavlen300'
+  | 'produktPlavlenyyHutorskoyKopch300'
+  | 'cheeseSlivochnyyPrettoMyagkiy200'
+  | 'cheeseMyagkiyUnagrandeKremChizSlivochnyyBezLaktozy140'
+  | 'cheeseMyagkiyUnagrandeMaskarponeBezLaktozy250'
+  | 'cheeseMyagkiySantabeneMaskarpone250'
+  | 'cheeseMyagkiyBonfestoMaskarpone500'
+  | 'cheeseMyagkiyBonfestoMaskarpone250'
+  | 'cheeseTvorozhnyyBonfestoKremChizSlivochnyy400'
+  | 'cheeseTvorozhnyyBonfestoKremChizEkstrazhirnyy400'
+  | 'cheeseTvorozhnyyCreamNuvoProfession200'
+  | 'cheeseTvorozhnyyCreamNuvoProfession380'
+  | 'cheesePlavlenyyHochlandFetaksa200'
+  | 'cheeseMyagkiyAristeyFetu250'
+  | 'cheeseRassolnyyAristeyBrynza250'
+  | 'cheesePlavlenyyYanSyrodelPhiladelphiaClassic180'
+  | 'cheeseMyagkiyChefWorks10Percent800'
+  | 'cheeseTvorozhnyySavushkinNogesaSlivochnyy1Kg'
+  | 'cheeseMyagkiyChefWorks40Percent800'
+  | 'cheesePolutverdyyVerhniyLugMotsarellaChiledzhiniKopchenyy145'
+  | 'cheesePolutverdyyBonfestoProvolettaKopchenyy120'
+  | 'produktBelkovoZhirovoyMolodoBalanceKosichkaKopchenaya235'
+  | 'cheeseKopchenyyBrovarskiySyrChechil43'
+  | 'cheeseKopchenyyBrovarskiyKosichkaSyrnaya43'
+  | 'cheeseRassolnyyBrovarskiySyrChechil45'
+  | 'cheeseMolochnoeUtroKosaKopchenyy95'
+  | 'cheeseRassolnyySyragorKosichkaSyrnayaKopch43'
+  | 'cheeseSochinskiyKosichkaKopchenyy100'
+  | 'produktPlavlenyyHutorskoyDzhiliKopch100'
+  | 'produktPlavlenyyHutorskoyDzhiliKopchSZelenyuIChesnokom100'
+  | 'produktPlavlenyyHutorskoyDzhiliKopchSVyalenymiTomatami100'
+  | 'cheeseOckapKPivuKopch50'
+  | 'cheesePolutverdyyDzhiliGlubokskiyKPivuKopch100'
 
 export type ProductImage = {
   name: string
@@ -3911,6 +3953,340 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-myagkiy-bonfesto-rikotta-persik-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyySvezaMotsarellaTertyy200: {
+    name: 'Сыр полутвердый Svezа Моцарелла тертый 40% фас 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-sveza-motsarella-tertyy-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiySvezaMotsarellaMyagkiy150: {
+    name: 'Сыр мягкий Svezа Моцарелла мягкий 45% 150 г мультивак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-sveza-motsarella-myagkiy-150g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiySvezaMotsarellaMini100: {
+    name: 'Сыр мягкий Svezа Моцарелла мини 45% 100 г мультивак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-sveza-motsarella-mini-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseBonfestoMotsarella12Sharikov100: {
+    name: 'Сыр Bonfesto Моцарелла 12 шариков 45% 100 г пленка / Сыр Galbani Моцарелла 45% 125 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-bonfesto-motsarella-12-sharikov-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseGalbaniMotsarella125: {
+    name: 'Сыр Bonfesto Моцарелла 12 шариков 45% 100 г пленка / Сыр Galbani Моцарелла 45% 125 г пленка',
+    src:
+      import.meta.env.BASE_URL + 'products/cheese-galbani-motsarella-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoBalanceMotsarellaMaxi100: {
+    name: 'Сыр мягкий Bonfesto BALANCE Моцарелла MAXI 30% 100 г пленка / Сыр мягкий Bonfesto BALANCE Моцарелла MINI 30% 100 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-balance-motsarella-maxi-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoBalanceMotsarellaMini100: {
+    name: 'Сыр мягкий Bonfesto BALANCE Моцарелла MAXI 30% 100 г пленка / Сыр мягкий Bonfesto BALANCE Моцарелла MINI 30% 100 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-balance-motsarella-mini-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyyVerhniyLugMotsarellaDlyaPitstsyNarez200: {
+    name: 'Сыр полутвердый Верхний луг Моцарелла для пиццы нарез 40% 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-verhniy-lug-motsarella-dlya-pitstsy-narez-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseKolbasnyyLaskovoeLetoMinchankaKopchPlavlen1Kg: {
+    name: 'Сыр колбасный Ласковое лето Минчанка копч плавлен 40% вес 1 кг пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-kolbasnyy-laskovoe-leto-minchanka-kopch-plavlen-1kg.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseKolbasnyyLaskovoeLetoMinchankaKopchenyyPlavlen300: {
+    name: 'Сыр колбасный Ласковое лето Минчанка копченый плавлен 40% 300 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-kolbasnyy-laskovoe-leto-minchanka-kopchenyy-plavlen-300g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  produktPlavlenyyHutorskoyKopch300: {
+    name: 'Продукт плавленый Хуторской копч 40% 300 г парафин',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-plavlenyy-hutorskoy-kopch-300g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseSlivochnyyPrettoMyagkiy200: {
+    name: 'Сыр сливочный Pretto мягкий 50% 200 г пл ст / Сыр мягкий UNAGRANDE крем чиз сливочный без лактозы 70% 140 г пл ст / Сыр мягкий UNAGRANDE Маскарпоне без лактозы 80% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-slivochnyy-pretto-myagkiy-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyUnagrandeKremChizSlivochnyyBezLaktozy140: {
+    name: 'Сыр сливочный Pretto мягкий 50% 200 г пл ст / Сыр мягкий UNAGRANDE крем чиз сливочный без лактозы 70% 140 г пл ст / Сыр мягкий UNAGRANDE Маскарпоне без лактозы 80% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-unagrande-krem-chiz-slivochnyy-bez-laktozy-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyUnagrandeMaskarponeBezLaktozy250: {
+    name: 'Сыр сливочный Pretto мягкий 50% 200 г пл ст / Сыр мягкий UNAGRANDE крем чиз сливочный без лактозы 70% 140 г пл ст / Сыр мягкий UNAGRANDE Маскарпоне без лактозы 80% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-unagrande-maskarpone-bez-laktozy-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiySantabeneMaskarpone250: {
+    name: 'Сыр мягкий Santabene Маскарпоне 80% 250 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 500 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-santabene-maskarpone-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoMaskarpone500: {
+    name: 'Сыр мягкий Santabene Маскарпоне 80% 250 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 500 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-maskarpone-500g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoMaskarpone250: {
+    name: 'Сыр мягкий Santabene Маскарпоне 80% 250 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 500 г полим уп / Сыр мягкий Bonfesto Маскарпоне 78% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-maskarpone-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizSlivochnyy400: {
+    name: 'Сыр творожный Bonfesto крем чиз сливочный 70% 400 г полим уп / Сыр творожный Bonfesto крем чиз экстражирный 70% 400 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-slivochnyy-400g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizEkstrazhirnyy400: {
+    name: 'Сыр творожный Bonfesto крем чиз сливочный 70% 400 г полим уп / Сыр творожный Bonfesto крем чиз экстражирный 70% 400 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-ekstrazhirnyy-400g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyCreamNuvoProfession200: {
+    name: 'Сыр творожный Cream Nuvo Профессион 65% 200 г контейнер / Сыр творожный Cream Nuvo Профессион 65% 380 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-cream-nuvo-profession-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyCreamNuvoProfession380: {
+    name: 'Сыр творожный Cream Nuvo Профессион 65% 200 г контейнер / Сыр творожный Cream Nuvo Профессион 65% 380 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-cream-nuvo-profession-380g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyHochlandFetaksa200: {
+    name: 'Сыр плавленый Hochland ФЕТАКСА 45% 200 г полим уп / Сыр мягкий Аристей Фету 45% 250 г пл ст / Сыр рассольный Аристей Брынза 45% 250 г пл ст / Сыр плавленый Ян сыродел PHILADELPHIA Classic 60% 180 г пакет',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-fetaksa-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyAristeyFetu250: {
+    name: 'Сыр плавленый Hochland ФЕТАКСА 45% 200 г полим уп / Сыр мягкий Аристей Фету 45% 250 г пл ст / Сыр рассольный Аристей Брынза 45% 250 г пл ст / Сыр плавленый Ян сыродел PHILADELPHIA Classic 60% 180 г пакет',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-aristey-fetu-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseRassolnyyAristeyBrynza250: {
+    name: 'Сыр плавленый Hochland ФЕТАКСА 45% 200 г полим уп / Сыр мягкий Аристей Фету 45% 250 г пл ст / Сыр рассольный Аристей Брынза 45% 250 г пл ст / Сыр плавленый Ян сыродел PHILADELPHIA Classic 60% 180 г пакет',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-rassolnyy-aristey-brynza-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyYanSyrodelPhiladelphiaClassic180: {
+    name: 'Сыр плавленый Hochland ФЕТАКСА 45% 200 г полим уп / Сыр мягкий Аристей Фету 45% 250 г пл ст / Сыр рассольный Аристей Брынза 45% 250 г пл ст / Сыр плавленый Ян сыродел PHILADELPHIA Classic 60% 180 г пакет',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-yan-syrodel-philadelphia-classic-180g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyChefWorks10Percent800: {
+    name: 'Сыр мягкий Chef Works 10% 800 г плоток / Сыр творожный Савушкин Ногеса сливочный 65% 1 кг ведро / Сыр мягкий Chef Works 40% 800 г плоток',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-chef-works-10-percent-800g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyySavushkinNogesaSlivochnyy1Kg: {
+    name: 'Сыр мягкий Chef Works 10% 800 г плоток / Сыр творожный Савушкин Ногеса сливочный 65% 1 кг ведро / Сыр мягкий Chef Works 40% 800 г плоток',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-savushkin-nogesa-slivochnyy-1kg.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyChefWorks40Percent800: {
+    name: 'Сыр мягкий Chef Works 10% 800 г плоток / Сыр творожный Савушкин Ногеса сливочный 65% 1 кг ведро / Сыр мягкий Chef Works 40% 800 г плоток',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-chef-works-40-percent-800g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyyVerhniyLugMotsarellaChiledzhiniKopchenyy145: {
+    name: 'Сыр полутвердый Верхний луг Моцарелла Чильеджини копченый 45% 145 г полим уп / Сыр полутвердый Bonfesto Проволета копченый 45% 120 г дой-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-verhniy-lug-motsarella-chiledzhini-kopchenyy-145g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyyBonfestoProvolettaKopchenyy120: {
+    name: 'Сыр полутвердый Верхний луг Моцарелла Чильеджини копченый 45% 145 г полим уп / Сыр полутвердый Bonfesto Проволета копченый 45% 120 г дой-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-bonfesto-provoletta-kopchenyy-120g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  produktBelkovoZhirovoyMolodoBalanceKosichkaKopchenaya235: {
+    name: 'Продукт белково-жировой Molodo balance Косичка копченая 40% 235 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-belkovo-zhirovoy-molodo-balance-kosichka-kopchenaya-235g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseKopchenyyBrovarskiySyrChechil43: {
+    name: 'Сыр копченый Броварский сыр Чечил 43% 100 г полим уп / Сыр копченый Броварский сыр Косичка сырная 43% 100 г полим уп / Сыр рассольный Броварский сыр Чечил 45% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-kopchenyy-brovarskiy-syr-chechil-43-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseKopchenyyBrovarskiyKosichkaSyrnaya43: {
+    name: 'Сыр копченый Броварский сыр Чечил 43% 100 г полим уп / Сыр копченый Броварский сыр Косичка сырная 43% 100 г полим уп / Сыр рассольный Броварский сыр Чечил 45% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-kopchenyy-brovarskiy-kosichka-syrnaya-43-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseRassolnyyBrovarskiySyrChechil45: {
+    name: 'Сыр копченый Броварский сыр Чечил 43% 100 г полим уп / Сыр копченый Броварский сыр Косичка сырная 43% 100 г полим уп / Сыр рассольный Броварский сыр Чечил 45% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-rassolnyy-brovarskiy-syr-chechil-45-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMolochnoeUtroKosaKopchenyy95: {
+    name: 'Сыр Молочное утро Коса копченый 95 г флоу-пак / Сыр рассольный Сырагор Косичка сырная копч 43% 100 г полим уп / Сыр Сочинский Косичка копченый 100 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnoe-utro-kosa-kopchenyy-95g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseRassolnyySyragorKosichkaSyrnayaKopch43: {
+    name: 'Сыр Молочное утро Коса копченый 95 г флоу-пак / Сыр рассольный Сырагор Косичка сырная копч 43% 100 г полим уп / Сыр Сочинский Косичка копченый 100 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-rassolnyy-syragor-kosichka-syrnaya-kopch-43-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseSochinskiyKosichkaKopchenyy100: {
+    name: 'Сыр Молочное утро Коса копченый 95 г флоу-пак / Сыр рассольный Сырагор Косичка сырная копч 43% 100 г полим уп / Сыр Сочинский Косичка копченый 100 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sochinskiy-kosichka-kopchenyy-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  produktPlavlenyyHutorskoyDzhiliKopch100: {
+    name: 'Продукт плавленый Хуторской Джили копч 40% 100 г в/уп / Продукт плавленый Хуторской Джили копч с зеленью и чесноком 40% 100 г полим уп / Продукт плавленый Хуторской Джили копч с вялеными томатами 40% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-plavlenyy-hutorskoy-dzhili-kopch-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  produktPlavlenyyHutorskoyDzhiliKopchSZelenyuIChesnokom100: {
+    name: 'Продукт плавленый Хуторской Джили копч 40% 100 г в/уп / Продукт плавленый Хуторской Джили копч с зеленью и чесноком 40% 100 г полим уп / Продукт плавленый Хуторской Джили копч с вялеными томатами 40% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-plavlenyy-hutorskoy-dzhili-kopch-s-zelenyu-i-chesnokom-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  produktPlavlenyyHutorskoyDzhiliKopchSVyalenymiTomatami100: {
+    name: 'Продукт плавленый Хуторской Джили копч 40% 100 г в/уп / Продукт плавленый Хуторской Джили копч с зеленью и чесноком 40% 100 г полим уп / Продукт плавленый Хуторской Джили копч с вялеными томатами 40% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/produkt-plavlenyy-hutorskoy-dzhili-kopch-s-vyalenymi-tomatami-100g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseOckapKPivuKopch50: {
+    name: 'Сыр OCKAP К пиву копч 45% 50 г в/уп / Сыр полутвердый Джили Глубокский к пиву копч 50% 100 г пакет',
+    src:
+      import.meta.env.BASE_URL + 'products/cheese-ockap-k-pivu-kopch-50g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyyDzhiliGlubokskiyKPivuKopch100: {
+    name: 'Сыр OCKAP К пиву копч 45% 50 г в/уп / Сыр полутвердый Джили Глубокский к пиву копч 50% 100 г пакет',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-dzhili-glubokskiy-k-pivu-kopch-100g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },

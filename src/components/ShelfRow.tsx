@@ -34,7 +34,10 @@ let ShelfRow = (props: Props) => {
   } = props
 
   return (
-    <div className="flex items-center border-t border-(--border-subtle) py-1">
+    <div
+      className="flex border-t border-(--border-subtle) py-1"
+      data-name="ShelfRow"
+    >
       <div className="flex" style={shelfStyle(shelf, cellSize)}>
         {shelf.products.map(({ product, number }, index) => {
           const showFaces = view === 'faces' && Boolean(firstImage(product))
@@ -68,7 +71,11 @@ let ShelfRow = (props: Props) => {
           )
         })}
       </div>
-      <span className="shrink-0 pl-2 text-[11px] whitespace-nowrap text-(--muted-text)">
+
+      <span
+        className="shrink-0 self-center pl-2 text-xs whitespace-nowrap text-(--muted-text)"
+        data-name="ShelfRow-total"
+      >
         {formatCm(shelfCm(shelf))} см
       </span>
     </div>
