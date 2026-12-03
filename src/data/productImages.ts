@@ -456,6 +456,41 @@ export type ProductImageKey =
   | 'cheesePolutverdyyBrestLitovskTraditsionnyyTertyy200'
   | 'cheesePolutverdyyBrestLitovskMaasdamTertyy200'
   | 'cheeseYanSyrodelParmezanKlassicheskiyTertyy180'
+  | 'cheesePolutverdyyBrestLitovskSlivochnyyNarezBrusok200'
+  | 'cheeseMyagkiySvezaFetaNezhnaya250'
+  | 'cheeseMyagkiySvezaBrynzaNezhnaya250'
+  | 'cheesePolutverdyySvezaSuluguni350'
+  | 'cheesePolutverdyySvezaMotsarellaDlyaPitstsy350'
+  | 'cheesePolutverdyySvezaSuluguni200'
+  | 'cheesePolutverdyySvezaMotsarellaDlyaPitstsy200'
+  | 'cheesePlavlenyyLaskovoeLetoSlivochnyy350'
+  | 'cheesePlavlenyyLaskovoeLetoSlivochnyyVkusVetchiny350'
+  | 'cheesePlavlenyyLaskovoeLetoSlivochnyy170'
+  | 'cheesePlavlenyyLaskovoeLetoVkusSyraKopchenogoMinchanka170'
+  | 'cheesePlavlenyyLaskovoeLetoVkusVetchina170'
+  | 'cheesePlavlenyyLaskovoeLetoMinchanka170'
+  | 'cheesePlavlenyyLaskovoeLetoVkusShokoladSladkiy170'
+  | 'cheesePlavlenyyLaskovoeLetoVkusMaasdam170'
+  | 'cheesePlavlenyyLaskovoeLetoSlivochnyyVkusCheddar170'
+  | 'cheesePlavlenyyLaskovoeLetoOrbita90'
+  | 'cheesePlavlenyyLaskovoeLetoShokoladnyySladkiy90'
+  | 'cheesePlavlenyyLaskovoeLetoDruzhba90'
+  | 'cheesePlavlenyyLaskovoeLetoSlivochnyy90'
+  | 'cheesePlavlenyyLaskovoeLetoSVetchinoy90'
+  | 'cheesePlavlenyyKobrinskieSyryKobrinskiy80'
+  | 'cheesePlavlenyyKobrinskieSyryLyubitelskiy80'
+  | 'cheesePlavlenyy1MOrshanskiy80'
+  | 'cheesePlavlenyy1MLyubitelskiy80'
+  | 'cheesePlavlenyy1MDruzhba80'
+  | 'cheesePlavlenyy1MKislomolochnyy80'
+  | 'cheesePlavlenyyHochlandChizburger200'
+  | 'cheesePlavlenyyHochlandGribySLukom230'
+  | 'cheesePlavlenyyHochlandIndeykaSProvanskimiTravami230'
+  | 'cheeseTvorozhnyyBonfestoKremChizKrevetkiIZelen140'
+  | 'cheeseTvorozhnyyBonfestoKremChizSlivochnyy140'
+  | 'cheeseTvorozhnyyBonfestoKremChizBalanceOvoshchiGril65'
+  | 'cheeseTvorozhnyyBonfestoKremChizBalancePestoIBazilik140'
+  | 'cheeseTvorozhnyyBonfestoKremChizSTrufelem140'
 
 export type ProductImage = {
   name: string
@@ -3452,6 +3487,286 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-yan-syrodel-parmezan-klassicheskiy-tertyy-180g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyyBrestLitovskSlivochnyyNarezBrusok200: {
+    name: 'Сыр полутвердый Брест-Литовск Сливочный нарез 50% брусок 200 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-brest-litovsk-slivochnyy-narez-brusok-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiySvezaFetaNezhnaya250: {
+    name: 'Сыр мягкий Svezа Фета Нежная 40% 250 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-sveza-feta-nezhnaya-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiySvezaBrynzaNezhnaya250: {
+    name: 'Сыр мягкий Svezа Брынза Нежная 40% 250 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-sveza-brynza-nezhnaya-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyySvezaSuluguni350: {
+    name: 'Сыр полутвердый Svezа Сулугуни 40% 350 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-sveza-suluguni-350g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyySvezaMotsarellaDlyaPitstsy350: {
+    name: 'Сыр полутвердый Svezа Моцарелла для пиццы 40% 350 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-sveza-motsarella-dlya-pitstsy-350g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyySvezaSuluguni200: {
+    name: 'Сыр полутвердый Svezа Сулугуни 40% 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-sveza-suluguni-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePolutverdyySvezaMotsarellaDlyaPitstsy200: {
+    name: 'Сыр полутвердый Svezа Моцарелла для пиццы 40% 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-sveza-motsarella-dlya-pitstsy-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSlivochnyy350: {
+    name: 'Сыр плавленый Ласковое лето сливочный 40% 350 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-slivochnyy-350g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSlivochnyyVkusVetchiny350: {
+    name: 'Сыр плавленый Ласковое лето сливочный вкус ветчины 40% 350 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-slivochnyy-vkus-vetchiny-350g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSlivochnyy170: {
+    name: 'Сыр плавленый Ласковое лето сливочный 40% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-slivochnyy-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoVkusSyraKopchenogoMinchanka170: {
+    name: 'Сыр плавленый Ласковое лето вкус сыра копченого Минчанка 45% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-vkus-syra-kopchenogo-minchanka-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoVkusVetchina170: {
+    name: 'Сыр плавленый Ласковое лето вкус ветчина 40% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-vkus-vetchina-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoMinchanka170: {
+    name: 'Сыр плавленый Ласковое лето Минчанка 45% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-minchanka-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoVkusShokoladSladkiy170: {
+    name: 'Сыр плавленый Ласковое лето вкус шоколад сладкий 30% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-vkus-shokolad-sladkiy-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoVkusMaasdam170: {
+    name: 'Сыр плавленый Ласковое лето вкус маасдам 45% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-vkus-maasdam-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSlivochnyyVkusCheddar170: {
+    name: 'Сыр плавленый Ласковое лето сливочный вкус чеддер 40% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-slivochnyy-vkus-chedder-170g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoOrbita90: {
+    name: 'Сыр плавленый Ласковое лето Орбита 30% 90 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-orbita-90g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoShokoladnyySladkiy90: {
+    name: 'Сыр плавленый Ласковое лето Шоколадный сладкий 30% 90 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-shokoladnyy-sladkiy-90g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoDruzhba90: {
+    name: 'Сыр плавленый Ласковое лето Дружба 45% 90 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-druzhba-90g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSlivochnyy90: {
+    name: 'Сыр плавленый Ласковое лето Сливочный 40% 90 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-slivochnyy-90g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyLaskovoeLetoSVetchinoy90: {
+    name: 'Сыр плавленый Ласковое лето с ветчиной 40% 90 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-laskovoe-leto-s-vetchinoy-90g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyKobrinskieSyryKobrinskiy80: {
+    name: 'Сыр плавленый Кобринские сыры Кобринский 40% 80 г фольга / Сыр плавленый Кобринские сыры Любительский 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-kobrinskie-syry-kobrinskiy-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyKobrinskieSyryLyubitelskiy80: {
+    name: 'Сыр плавленый Кобринские сыры Кобринский 40% 80 г фольга / Сыр плавленый Кобринские сыры Любительский 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-kobrinskie-syry-lyubitelskiy-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyy1MOrshanskiy80: {
+    name: 'Сыр плавленый 1М Оршанский 30% 80 г фольга / Сыр плавленый 1М Любительский 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-1m-orshanskiy-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyy1MLyubitelskiy80: {
+    name: 'Сыр плавленый 1М Оршанский 30% 80 г фольга / Сыр плавленый 1М Любительский 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-1m-lyubitelskiy-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyy1MDruzhba80: {
+    name: 'Сыр плавленый 1М Дружба 55% 80 г фольга / Сыр плавленый 1М Кисломолочный 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-1m-druzhba-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyy1MKislomolochnyy80: {
+    name: 'Сыр плавленый 1М Дружба 55% 80 г фольга / Сыр плавленый 1М Кисломолочный 45% 80 г фольга',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-1m-kislomolochnyy-80g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyHochlandChizburger200: {
+    name: 'Сыр плавленый Hochland чизбургер 50% 200 г пл ст / Сыр плавленый Hochland грибы с луком 40% 230 г пл ст / Сыр плавленый Hochland индейка с прованскими травами 40% 230 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-chizburger-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyHochlandGribySLukom230: {
+    name: 'Сыр плавленый Hochland чизбургер 50% 200 г пл ст / Сыр плавленый Hochland грибы с луком 40% 230 г пл ст / Сыр плавленый Hochland индейка с прованскими травами 40% 230 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-griby-s-lukom-230g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyHochlandIndeykaSProvanskimiTravami230: {
+    name: 'Сыр плавленый Hochland чизбургер 50% 200 г пл ст / Сыр плавленый Hochland грибы с луком 40% 230 г пл ст / Сыр плавленый Hochland индейка с прованскими травами 40% 230 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-indeyka-s-provanskimi-travami-230g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizKrevetkiIZelen140: {
+    name: 'Сыр творожный Bonfesto крем чиз креветки и зелень 65% 140 г полим уп / Сыр творожный Bonfesto крем чиз сливочный 65% 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-krevetki-i-zelen-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizSlivochnyy140: {
+    name: 'Сыр творожный Bonfesto крем чиз креветки и зелень 65% 140 г полим уп / Сыр творожный Bonfesto крем чиз сливочный 65% 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-slivochnyy-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizBalanceOvoshchiGril65: {
+    name: 'Сыр творожный Bonfesto крем чиз Balance с наполнителем со вкусом овощи гриль 65% / Сыр творожный Bonfesto крем чиз Balance песто и базилик 65% 140 г полим уп / Сыр творожный Bonfesto крем чиз с трюфелем 65% 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-balance-ovoshchi-gril-65.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizBalancePestoIBazilik140: {
+    name: 'Сыр творожный Bonfesto крем чиз Balance с наполнителем со вкусом овощи гриль 65% / Сыр творожный Bonfesto крем чиз Balance песто и базилик 65% 140 г полим уп / Сыр творожный Bonfesto крем чиз с трюфелем 65% 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-balance-pesto-i-bazilik-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizSTrufelem140: {
+    name: 'Сыр творожный Bonfesto крем чиз Balance с наполнителем со вкусом овощи гриль 65% / Сыр творожный Bonfesto крем чиз Balance песто и базилик 65% 140 г полим уп / Сыр творожный Bonfesto крем чиз с трюфелем 65% 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-s-trufelem-140g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
