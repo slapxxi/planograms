@@ -240,7 +240,7 @@ def crop_to_alpha(image, padding: int, threshold: int):
         alpha = alpha.point(lambda value: 255 if value > threshold else 0)
     bbox = alpha.getbbox()
     if bbox is None:
-        raise RuntimeError("BEN returned an empty foreground")
+        raise RuntimeError("model returned an empty foreground")
 
     if padding:
         left, upper, right, lower = bbox

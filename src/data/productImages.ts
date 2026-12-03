@@ -389,6 +389,16 @@ export type ProductImageKey =
   | 'cheesePresidentLeGrenierExtraFondant200'
   | 'cheeseBabushkinaKrinkaMoguchiyLev180'
   | 'cheeseAlgerdGaudaGrand250'
+  | 'cheeseAlgerdMonarh250'
+  | 'cheeseYanSyrodelAlgerdAsyago250'
+  | 'cheeseAlgerdParmezanKlassicheskiy250'
+  | 'cheeseSlavyanskieTraditsiiSlivochnyy200'
+  | 'cheeseSlavyanskieTraditsiiTilziter200'
+  | 'cheeseMinskayaMarkaGauda200'
+  | 'cheeseMinskayaMarkaRossiyskiyElit200'
+  | 'cheeseTvorozhnyySvezaSlivochnyySlicenarez150'
+  | 'cheeseTvorozhnyySvezaProvansTravySlicenarez150'
+  | 'cheesePlavlenyyBrestLitovskKopchenyy150'
 
 export type ProductImage = {
   name: string
@@ -2851,6 +2861,84 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     name: 'Сыр Альгерд Гауда GRAND 45% 250 г флоу-пак',
     src:
       import.meta.env.BASE_URL + 'products/cheese-algerd-gauda-grand-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseAlgerdMonarh250: {
+    name: 'Сыр Альгерд Монарх 45% 250 г флоу-пак',
+    src: import.meta.env.BASE_URL + 'products/cheese-algerd-monarh-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseYanSyrodelAlgerdAsyago250: {
+    name: 'Сыр Ян сыродел Альгерд Асьяго 45% 250 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-yan-syrodel-algerd-asyago-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseAlgerdParmezanKlassicheskiy250: {
+    name: 'Сыр Альгерд Пармезан классический 45% 250 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-algerd-parmezan-klassicheskiy-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseSlavyanskieTraditsiiSlivochnyy200: {
+    name: 'Сыр Славянские традиции Сливочный 45% 200 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-slavyanskie-traditsii-slivochnyy-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseSlavyanskieTraditsiiTilziter200: {
+    name: 'Сыр Славянские традиции Тильзитер 45% 200 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-slavyanskie-traditsii-tilziter-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMinskayaMarkaGauda200: {
+    name: 'Сыр Минская марка Гауда 45% 200 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-minskaya-marka-gauda-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMinskayaMarkaRossiyskiyElit200: {
+    name: 'Сыр Минская марка Российский элит 45% 200 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-minskaya-marka-rossiyskiy-elit-200g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyySvezaSlivochnyySlicenarez150: {
+    name: 'Сыр творожный Svezа Сливочный слайс нарез 60% 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-sveza-slivochnyy-slicenarez-150g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyySvezaProvansTravySlicenarez150: {
+    name: 'Сыр творожный Svezа с прованскими травами слайс нарез 60% 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-sveza-provans-travy-slicenarez-150g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheesePlavlenyyBrestLitovskKopchenyy150: {
+    name: 'Сыр плавленый Брест-Литовск Копченый 40% ломтевой слайснарез 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-brest-litovsk-kopchenyy-150g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
