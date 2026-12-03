@@ -491,6 +491,22 @@ export type ProductImageKey =
   | 'cheeseTvorozhnyyBonfestoKremChizBalanceOvoshchiGril65'
   | 'cheeseTvorozhnyyBonfestoKremChizBalancePestoIBazilik140'
   | 'cheeseTvorozhnyyBonfestoKremChizSTrufelem140'
+  | 'cheeseTvorozhnyyBonfestoKremChizVozdushnyyLosos125'
+  | 'cheeseTvorozhnyyBonfestoKremChizVozdushnyyPestoIBazilik125'
+  | 'cheeseTvorozhnyyUmalatRibliSAdzhikoy130'
+  | 'cheeseMyagkiyTvorozhnyyUmalatRibliSKhrenomIChesnokom130'
+  | 'cheeseTvorozhnyyUmalatRibliSTravami130'
+  | 'cheeseTvorozhnyyUmalatRibliSoSlavnoySochyu130'
+  | 'cheeseTvorozhnyyViolettaSZelenyu140'
+  | 'cheeseTvorozhnyyViolettaSKrevetkami140'
+  | 'cheeseTvorozhnyyViolettaShokoladnyy140'
+  | 'cheeseTvorozhnyyViolettaSlivochnyy140'
+  | 'cheeseMyagkiyBonfestoRikotta250'
+  | 'cheeseMyagkiyBonfestoRikottaBalance220'
+  | 'cheeseMyagkiyBonfestoRikottaLimon125'
+  | 'cheeseMyagkiyBonfestoRikottaMalina125'
+  | 'cheeseMyagkiyBonfestoRikottaSolenaKaramel125'
+  | 'cheeseMyagkiyBonfestoRikottaPersik125'
 
 export type ProductImage = {
   name: string
@@ -3767,6 +3783,134 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-tvorozhnyy-bonfesto-krem-chiz-s-trufelem-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizVozdushnyyLosos125: {
+    name: 'Сыр творожный Bonfesto крем чиз воздушный лосось 65% 125 г полим уп / Сыр творожный Bonfesto крем чиз воздушный песто и базилик 65% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-vozdushnyy-losos-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyBonfestoKremChizVozdushnyyPestoIBazilik125: {
+    name: 'Сыр творожный Bonfesto крем чиз воздушный лосось 65% 125 г полим уп / Сыр творожный Bonfesto крем чиз воздушный песто и базилик 65% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-bonfesto-krem-chiz-vozdushnyy-pesto-i-bazilik-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyUmalatRibliSAdzhikoy130: {
+    name: 'Сыр творожный Умалат Рибли с аджикой 60% 130 г пл ст / Сыр мягкий творожный Умалат Рибли с хреном и чесноком 60% 130 г пл ст / Сыр творожный Умалат Рибли с травами 60% 130 г пл ст / Сыр творожный Умалат Рибли со славной сочью 60% 130 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-umalat-ribli-s-adzhikoy-130g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyTvorozhnyyUmalatRibliSKhrenomIChesnokom130: {
+    name: 'Сыр творожный Умалат Рибли с аджикой 60% 130 г пл ст / Сыр мягкий творожный Умалат Рибли с хреном и чесноком 60% 130 г пл ст / Сыр творожный Умалат Рибли с травами 60% 130 г пл ст / Сыр творожный Умалат Рибли со славной сочью 60% 130 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-tvorozhnyy-umalat-ribli-s-khrenom-i-chesnokom-130g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyUmalatRibliSTravami130: {
+    name: 'Сыр творожный Умалат Рибли с аджикой 60% 130 г пл ст / Сыр мягкий творожный Умалат Рибли с хреном и чесноком 60% 130 г пл ст / Сыр творожный Умалат Рибли с травами 60% 130 г пл ст / Сыр творожный Умалат Рибли со славной сочью 60% 130 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-umalat-ribli-s-travami-130g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyUmalatRibliSoSlavnoySochyu130: {
+    name: 'Сыр творожный Умалат Рибли с аджикой 60% 130 г пл ст / Сыр мягкий творожный Умалат Рибли с хреном и чесноком 60% 130 г пл ст / Сыр творожный Умалат Рибли с травами 60% 130 г пл ст / Сыр творожный Умалат Рибли со славной сочью 60% 130 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-umalat-ribli-so-slavnoy-sochyu-130g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyViolettaSZelenyu140: {
+    name: 'Сыр творожный Виолетта с зеленью 70% 140 г пл ст / Сыр творожный Виолетта с креветками 70% 140 г пл ст / Сыр творожный Виолетта шоколадный 50% 140 г пл ст / Сыр творожный Виолетта Сливочный 70% 140 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-violetta-s-zelenyu-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyViolettaSKrevetkami140: {
+    name: 'Сыр творожный Виолетта с зеленью 70% 140 г пл ст / Сыр творожный Виолетта с креветками 70% 140 г пл ст / Сыр творожный Виолетта шоколадный 50% 140 г пл ст / Сыр творожный Виолетта Сливочный 70% 140 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-violetta-s-krevetkami-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyViolettaShokoladnyy140: {
+    name: 'Сыр творожный Виолетта с зеленью 70% 140 г пл ст / Сыр творожный Виолетта с креветками 70% 140 г пл ст / Сыр творожный Виолетта шоколадный 50% 140 г пл ст / Сыр творожный Виолетта Сливочный 70% 140 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-violetta-shokoladnyy-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseTvorozhnyyViolettaSlivochnyy140: {
+    name: 'Сыр творожный Виолетта с зеленью 70% 140 г пл ст / Сыр творожный Виолетта с креветками 70% 140 г пл ст / Сыр творожный Виолетта шоколадный 50% 140 г пл ст / Сыр творожный Виолетта Сливочный 70% 140 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-tvorozhnyy-violetta-slivochnyy-140g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikotta250: {
+    name: 'Сыр мягкий Bonfesto Рикотта 40% 250 г пл ст / Сыр мягкий Bonfesto Рикотта Balance 25% 220 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-250g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikottaBalance220: {
+    name: 'Сыр мягкий Bonfesto Рикотта 40% 250 г пл ст / Сыр мягкий Bonfesto Рикотта Balance 25% 220 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-balance-220g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikottaLimon125: {
+    name: 'Сыр мягкий Bonfesto Рикотта лимон 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта малина 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта соленая карамель 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта персик 40% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-limon-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikottaMalina125: {
+    name: 'Сыр мягкий Bonfesto Рикотта лимон 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта малина 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта соленая карамель 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта персик 40% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-malina-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikottaSolenaKaramel125: {
+    name: 'Сыр мягкий Bonfesto Рикотта лимон 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта малина 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта соленая карамель 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта персик 40% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-solena-karamel-125g.webp',
+    source:
+      'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseMyagkiyBonfestoRikottaPersik125: {
+    name: 'Сыр мягкий Bonfesto Рикотта лимон 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта малина 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта соленая карамель 40% 125 г полим уп / Сыр мягкий Bonfesto Рикотта персик 40% 125 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-bonfesto-rikotta-persik-125g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
