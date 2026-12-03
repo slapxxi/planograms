@@ -4,7 +4,7 @@ export function getGroupView(
   views: Record<string, GroupView>,
   groupId: string,
 ): GroupView {
-  return views[groupId] ?? 'cards'
+  return views[groupId] ?? 'faces'
 }
 
 export function isGroupCollapsed(

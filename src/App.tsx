@@ -221,9 +221,7 @@ let App = () => {
 
   const handleToggleAllViews = () => {
     const nextViews: Record<string, GroupView> = {}
-    if (nextView === 'faces') {
-      for (const group of groups) nextViews[group.id] = 'faces'
-    }
+    for (const group of groups) nextViews[group.id] = nextView
     setViews(nextViews)
   }
 
@@ -259,8 +257,12 @@ let App = () => {
     setCellSize(DEFAULT_CELL_SIZE)
     setSearch({ query: '', selectedNumber: null })
     setResultsVisible(false)
-    setCollapsedGroups(new Set())
-    setViews({})
+    setCollapsedGroups(new Set(groups.map((group) => group.id)))
+    setViews(
+      Object.fromEntries(
+        groups.map((group) => [group.id, 'faces' as const]),
+      ) as Record<string, GroupView>,
+    )
     setRecentQueries([])
   }
 
@@ -365,7 +367,7 @@ let App = () => {
               </>
             ) : null}
             <button
-              className="inline-flex h-10 items-center gap-1.5 rounded-[4px] bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
+              className="inline-flex h-10 items-center gap-1.5 rounded-sm bg-(--surface) px-3 text-xs text-(--control-text) transition-colors hover:bg-(--control-hover)"
               onClick={handleToggleAllGroups}
               title={
                 allCollapsed ? 'Развернуть все таблицы' : 'Свернуть все таблицы'

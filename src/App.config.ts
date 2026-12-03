@@ -210,34 +210,53 @@ export function addRecentQuery(queries: string[], value: string) {
 }
 
 export function readCollapsedGroups() {
-  const raw = new URLSearchParams(window.location.search).get(COLLAPSED_PARAM)
-  return new Set(decodeGroupIds(raw))
+  const params = new URLSearchParams(window.location.search)
+  if (!params.has(COLLAPSED_PARAM)) {
+    return new Set(groups.map((group) => group.id))
+  }
+  return new Set(decodeGroupIds(params.get(COLLAPSED_PARAM)))
 }
 
 export function writeCollapsedGroups(collapsedGroups: Set<string>) {
   updateUrlParams((params) => {
+    if (groups.every((group) => collapsedGroups.has(group.id))) {
+      params.delete(COLLAPSED_PARAM)
+      return
+    }
     const encoded = encodeGroupIds(collapsedGroups)
     if (encoded) params.set(COLLAPSED_PARAM, encoded)
-    else params.delete(COLLAPSED_PARAM)
+    else params.set(COLLAPSED_PARAM, '')
   })
 }
 
 export function readViews() {
-  const raw = new URLSearchParams(window.location.search).get(VIEW_PARAM)
+  const params = new URLSearchParams(window.location.search)
+  if (!params.has(VIEW_PARAM)) {
+    return Object.fromEntries(
+      groups.map((group) => [group.id, 'faces' as const]),
+    ) as Record<string, GroupView>
+  }
+  const faceIds = new Set(decodeGroupIds(params.get(VIEW_PARAM)))
   return Object.fromEntries(
-    decodeGroupIds(raw).map((id) => [id, 'faces' as const]),
+    groups.map((group) => [
+      group.id,
+      faceIds.has(group.id) ? ('faces' as const) : ('cards' as const),
+    ]),
   ) as Record<string, GroupView>
 }
 
 export function writeViews(views: Record<string, GroupView>) {
   updateUrlParams((params) => {
-    const encoded = encodeGroupIds(
-      Object.entries(views)
-        .filter(([, view]) => view === 'faces')
-        .map(([id]) => id),
-    )
+    const faceIds = groups
+      .filter((group) => (views[group.id] ?? 'faces') === 'faces')
+      .map((group) => group.id)
+    if (faceIds.length === groups.length) {
+      params.delete(VIEW_PARAM)
+      return
+    }
+    const encoded = encodeGroupIds(faceIds)
     if (encoded) params.set(VIEW_PARAM, encoded)
-    else params.delete(VIEW_PARAM)
+    else params.set(VIEW_PARAM, '')
   })
 }
 

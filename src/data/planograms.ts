@@ -2718,13 +2718,13 @@ export const groups: Group[] = [
             images: ['cheeseMolochnyyMirSmetankovyySlicenarez150'],
           },
           {
-            name: 'Сыр Поставы городов Сливочный 45% 150 г в уп',
+            name: 'Сыр Поставы городок Сливочный 45% 150 г в уп',
             faces: 1,
             faceSpan: 1.1875,
             images: ['cheesePostavyGorodovSlivochnyy150'],
           },
           {
-            name: 'Сыр Поставы городов Пармезан Гранд 45% 150 г полим уп',
+            name: 'Сыр Поставы городок Пармезан Гранд 45% 150 г полим уп',
             faces: 1,
             faceSpan: 1.1875,
             images: ['cheesePostavyGorodovParmezanGrand150'],
@@ -3273,6 +3273,7 @@ export const groups: Group[] = [
             name: 'Сыр мягкий Svezа Моцарелла 45% 100 г мультивак',
             faces: 1,
             faceSpan: 1.8125,
+            images: ['cheeseMyagkiySvezaMotsarella100'],
           },
           {
             name: 'Сыр мягкий Svezа Моцарелла мини 45% 100 г мультивак',
@@ -3465,9 +3466,10 @@ export const groups: Group[] = [
       {
         products: [
           {
-            name: 'Сыр мягкий Suprema с бел плюс 60% 125 г булмул',
+            name: 'Сыр мягкий Supreme с бел плюс 60% 125 г булбул',
             faces: 1,
             faceSpan: 1.375,
+            images: ['cheeseMyagkiySupremeSBelPlus125'],
           },
           {
             name: 'Сыр мягкий President Le Grenier Extra Fondant с бел плюс 60% 200 г бум уп',
@@ -3476,9 +3478,10 @@ export const groups: Group[] = [
             images: ['cheesePresidentLeGrenierExtraFondant200'],
           },
           {
-            name: 'Крем-сыр Chasse Piese Без с пустой плесенью 70 г полим уп',
+            name: 'Крем-сыр Cheese Pleasure с голубой плесенью 70 г полим уп',
             faces: 1,
             faceSpan: 0.975,
+            images: ['creamCheesePleasureBlueMold70'],
           },
           {
             name: 'Крем-сыр Chasse Piese Без с пустой плесенью и моккадой 70 г полим уп',
@@ -3486,39 +3489,46 @@ export const groups: Group[] = [
             faceSpan: 0.975,
           },
           {
-            name: 'Крем-сыр Слайс-сметан. 1908 DORBLU а ля сметан с палубой плесенью 55% 80 г пл ст',
+            name: 'Крем-сыр Слайс-сметан. 1908 DORBLU а ля сметан с голубой плесенью 55% 80 г пл ст',
             faces: 1,
             faceSpan: 0.975,
+            images: ['creamCheeseDorbluSlicedSmetana80'],
           },
           {
-            name: 'Сыр NATURA SELECTION Blue Cheese с палубой плесенью 50% 100 г полим уп',
+            name: 'Сыр NATURA SELECTION Blue Cheese с голубой плесенью 50% 100 г полим уп',
             faces: 1,
             faceSpan: 0.8125,
+            images: ['cheeseNaturaSelectionBlueCheese100'],
           },
           {
-            name: 'Сыр мягкий President Royal bleu с палубой плесенью 55% 125 г полим уп',
+            name: 'Сыр мягкий President Royal bleu с голубой плесенью 55% 125 г полим уп',
             faces: 1,
             faceSpan: 1.5,
+            images: ['cheeseMyagkiyPresidentRoyalBleu125'],
           },
           {
-            name: 'Сыр Calfan с палубой плесенью 62% 125 г полим уп',
+            name: 'Сыр Galbani с голубой плесенью 62% 125 г полим уп',
             faces: 1,
             faceSpan: 1.5,
+            images: ['cheeseGalbaniBlueCheese125'],
           },
           {
-            name: 'Сыр МоцлЫ с палубой благородной плесенью 50% 100 г газул',
+            name: 'Сыр Mozer с голубой благородной плесенью 50% 100 г газул',
             faces: 1,
             faceSpan: 1.325,
+            images: ['cheeseMozerBlueCheese100'],
           },
           {
-            name: 'Сыр Рокфорт с палубой плесенью 55% 130 г газул',
+            name: 'Сыр Рокфорти с голубой плесенью 55% 130 г газул',
             faces: 1,
             faceSpan: 1.325,
+            images: ['cheeseRokfortiBlueCheese130'],
           },
           {
-            name: 'Сыр TEMPLIER с палубой плесенью 55% 130 г газул',
+            name: 'Сыр TEMPLIER с голубой плесенью 55% 130 г газул',
             faces: 1,
             faceSpan: 1.875,
+            images: ['cheeseTemplierBlueCheese130'],
           },
         ],
       },
@@ -3581,7 +3591,7 @@ export const groups: Group[] = [
             faceSpan: 0.9375,
           },
           {
-            name: 'Сыр мягкий BERGER CAMEмberT с бел плес 50% 125 г картбул',
+            name: 'Сыр мягкий BERGER Camembert с бел плес 50% 125 г картбул',
             faces: 1,
             faceSpan: 1.1875,
           },
@@ -3747,7 +3757,7 @@ export const groups: Group[] = [
             faceSpan: 1.125,
           },
           {
-            name: 'Сыр ТМ"Бабушкина крынка" Беатрис с ароматом грибы 45% фас 200 г полим уп',
+            name: 'Сыр ТМ"Бабушкина крынка" Беатрис с ароматом грибов 45% фас 200 г полим уп',
             faces: 1,
             faceSpan: 0.8125,
           },
@@ -3804,12 +3814,12 @@ export const groups: Group[] = [
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр плавленый Hochland Acsорти сияе сливочный с ветчиной и грибами 50% сегмент',
+            name: 'Сыр плавленый Hochland Ассорти сияние сливочный с ветчиной и грибами 50% сегмент',
             faces: 1,
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр плавленый Hochland Acsорти сливочный, бекон,томат и зелень, с ветчиной сегм',
+            name: 'Сыр плавленый Hochland Ассорти сливочный, бекон,томат и зелень, с ветчиной сегм',
             faces: 1,
             faceSpan: 1.375,
           },
@@ -3819,17 +3829,17 @@ export const groups: Group[] = [
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр плавленый Hochland Acsорти с грибами 50% сегмент 140 г булмул',
+            name: 'Сыр плавленый Hochland Ассорти с грибами 50% сегмент 140 г булмул',
             faces: 1,
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр плавленый Hochland Acsорти жареное 50% сегмент 140 г булмул',
+            name: 'Сыр плавленый Hochland Ассорти жареное 50% сегмент 140 г булмул',
             faces: 1,
             faceSpan: 1.375,
           },
           {
-            name: 'Сыр плавленый Hochland Acsорти нежное 50% сегмент 140 г булмул',
+            name: 'Сыр плавленый Hochland Ассорти нежное 50% сегмент 140 г булмул',
             faces: 1,
             faceSpan: 1.375,
           },
@@ -3883,7 +3893,7 @@ export const groups: Group[] = [
             faceSpan: 1.125,
           },
           {
-            name: 'Сыр плавленый Hochland чиэбургер 45% ломтевой 150 г полим уп',
+            name: 'Сыр плавленый Hochland чизбургер 45% ломтевой 150 г полим уп',
             faces: 1,
             faceSpan: 1.125,
           },
@@ -3960,13 +3970,13 @@ export const groups: Group[] = [
             height: 3,
           },
           {
-            name: 'Сыр сухой Поставы городов Сырные шарики Cheese balls с копченой паприкой солен 4 / Сыр сухой Поставы городов Сырные шарики Cheese balls со вкусом тай-чили солен 43 / Сыр сухой Поставы городов Сырные шарики Cheese balls со вкусом креветки на гриле / Сыр сухой Поставы городов Сырные шарики Cheese balls с луком репчатым солен 43%',
+            name: 'Сыр сухой Поставы городок Сырные шарики Cheese balls с копченой паприкой солен 4 / Сыр сухой Поставы городок Сырные шарики Cheese balls со вкусом тай-чили солен 43 / Сыр сухой Поставы городок Сырные шарики Cheese balls со вкусом креветки на гриле / Сыр сухой Поставы городок Сырные шарики Cheese balls с луком репчатым солен 43%',
             faces: 1,
             faceSpan: 1.75,
             height: 4,
           },
           {
-            name: 'Сыр сухой Поставы городов Сырные шарики Cheese balls с чесноком солен 43% 75 г п / Сыр сухой Поставы городов Сырные шарики Cheese balls с ароматом копчения 75 г па / Сыр сухой Поставы городов Сырные шарики Cheese balls солен 75 г пакет',
+            name: 'Сыр сухой Поставы городок Сырные шарики Cheese balls с чесноком солен 43% 75 г п / Сыр сухой Поставы городок Сырные шарики Cheese balls с ароматом копчения 75 г па / Сыр сухой Поставы городок Сырные шарики Cheese balls солен 75 г пакет',
             faces: 1,
             faceSpan: 1.75,
             height: 3,
