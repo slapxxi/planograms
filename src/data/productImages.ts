@@ -559,6 +559,11 @@ export type ProductImageKey =
   | 'cheeseMozerBlueCheese100'
   | 'cheeseRokfortiBlueCheese130'
   | 'cheeseTemplierBlueCheese130'
+  | 'yogurtErmigHyperHighProteinKlubnika160'
+  | 'yogurtErmigHyperHighProteinMango160'
+  | 'pudingErmanHyperHighProteinKaramele'
+  | 'pudingErmanHyperHighProteinVanil'
+  | 'pudingErmanHyperHighProteinShokolad'
 
 export type ProductImage = {
   name: string
@@ -4378,5 +4383,40 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/cheese-templier-blue-cheese-130g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  yogurtErmigHyperHighProteinKlubnika160: {
+    name: 'Йогурт Эрмиг HYPER HIGH PROTEIN клубника без лактозы обогащен белком 0,4% 160 г п',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-ermig-hyper-high-protein-klubnika-160g.webp',
+    source: 'Фото пользователя',
+  },
+  yogurtErmigHyperHighProteinMango160: {
+    name: 'Йогурт Эрмиг HYPER HIGH PROTEIN манго без лактозы обогащен белком 0,4% 160 г п ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/yogurt-ermig-hyper-high-protein-mango-160g.webp',
+    source: 'Фото пользователя',
+  },
+  pudingErmanHyperHighProteinKaramele: {
+    name: 'Пудинг Эрман HYPER HIGH PROTEIN со вкусом карамели без лактозы обогащен белком 1%',
+    src:
+      import.meta.env.BASE_URL +
+      'products/puding-erman-hyper-high-protein-karamele.webp',
+    source: 'Фото пользователя',
+  },
+  pudingErmanHyperHighProteinVanil: {
+    name: 'Пудинг Эрман HYPER HIGH PROTEIN со вкусом ванили без лактозы обогащен белком 1,5%',
+    src:
+      import.meta.env.BASE_URL +
+      'products/puding-erman-hyper-high-protein-vanil.webp',
+    source: 'Фото пользователя',
+  },
+  pudingErmanHyperHighProteinShokolad: {
+    name: 'Пудинг Эрман HYPER HIGH PROTEIN со вкусом шоколада без лактозы обогащен белком 1%',
+    src:
+      import.meta.env.BASE_URL +
+      'products/puding-erman-hyper-high-protein-shokolad.webp',
+    source: 'Фото пользователя',
   },
 }

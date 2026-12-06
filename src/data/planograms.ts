@@ -1914,9 +1914,10 @@ export const groups: Group[] = [
             images: ['bioyogurtAktibioBezSakhara3130'],
           },
           {
-            name: 'Йогурт Греческий Молочный Мир, 1.8%, 140 г',
+            name: 'Йогурт Молочный мир Греческий яблоко-злак-семена базилика 1,8% 140 г п/ст / Йогурт Молочный мир Греческий черника 1,8% 140 г п/ст / Йогурт Молочный мир Греческий маракуйя 1,8% 140 г п/ст',
             faces: 1,
-            height: 2,
+            faceSpan: 0.9375,
+            height: 3,
             images: ['yogurtGreekMolochnyyMir18140'],
           },
           {
@@ -1927,18 +1928,25 @@ export const groups: Group[] = [
             images: ['yogurtGreekEpicaNatural25130'],
           },
           {
-            name: 'Йогурт греческий Epica натуральный, 2.5%, 130 г',
+            name: 'Йогурт Эрмиг HYPER HIGH PROTEIN клубника без лактозы обогащен белком 0,4% 160 г п / Йогурт Эрмиг HYPER HIGH PROTEIN манго без лактозы обогащен белком 0,4% 160 г п ст',
             faces: 1,
-            faceSpan: 2,
+            faceSpan: 1.1875,
             height: 2,
-            images: ['yogurtGreekEpicaNatural25130'],
+            images: [
+              'yogurtErmigHyperHighProteinKlubnika160',
+              'yogurtErmigHyperHighProteinMango160',
+            ],
           },
           {
-            name: 'Йогурт греческий Epica натуральный, 2.5%, 130 г',
+            name: 'Пудинг Эрман HYPER HIGH PROTEIN со вкусом карамели без лактозы обогащен белком 1% / Пудинг Эрман HYPER HIGH PROTEIN со вкусом ванили без лактозы обогащен белком 1,5% / Пудинг Эрман HYPER HIGH PROTEIN со вкусом шоколада без лактозы обогащен белком 1%',
             faces: 1,
-            faceSpan: 2,
-            height: 2,
-            images: ['yogurtGreekEpicaNatural25130'],
+            faceSpan: 1.1875,
+            height: 3,
+            images: [
+              'pudingErmanHyperHighProteinKaramele',
+              'pudingErmanHyperHighProteinVanil',
+              'pudingErmanHyperHighProteinShokolad',
+            ],
           },
           {
             name: 'Молочный коктейль Топ пауэр с высоким содержанием белка, 1%, 450 г',
@@ -2168,9 +2176,10 @@ export const groups: Group[] = [
             images: ['syrokTvorozhnyyActiveProtein580'],
           },
           {
-            name: 'Сырок творожный глаз без сахара 18% 45г Бабушкина',
+            name: 'Сырок глазир ТМ"Бабушкина крынка" черника бісах 18% 45 г флоу-пак / Сырок глазир ТМ"Бабушкина крынка" бісах какао 18% 45 г флоу-пак',
             faces: 1,
-            height: 4,
+            faceSpan: 0.75,
+            height: 2,
             images: ['syrokTvorozhnyyGlazBezSakhara1845Babushkina'],
           },
           {
@@ -2214,11 +2223,12 @@ export const groups: Group[] = [
             images: ['milkSgushchennoeBezlaktoznoeRogachev380'],
           },
           {
-            name: 'Масло сладкосливоч безлактозное 1М Молочный 82.5%/Масло сладкосливочное несоленое А2',
+            name: 'Масло топленое Белорусское сырь ГХИ 99% 200 г ст/бан / Масло сладкосливоч безлактозное 1М Молочный 82.5% / Масло сладкосливочное несоленое А2',
             faces: 1,
             faceSpan: 1.25,
-            height: 2,
+            height: 3,
             images: [
+              'masloToplenoe',
               'masloSladkoslivochBezlaktoznoe1MMolochnyy825',
               'masloSladkoslivochnoeNesolenoeA2',
             ],
