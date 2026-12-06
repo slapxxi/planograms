@@ -584,6 +584,32 @@ export type ProductImageKey =
   | 'cheeseWeightedBlueWhiteMold'
   | 'cheeseWeightedAged'
   | 'cheeseWeightedBrestLitovskSavierMezanVyderzhannyy'
+  | 'cheeseAlherdDzhyugasKolotyy45150'
+  | 'cheeseAlherdParmesanClassicKolotyy45150'
+  | 'cheeseAlherdGojusVyderzhKopchenyy45150'
+  | 'cheeseDankeSverhtverdyyParmesan6M100'
+  | 'cheeseDankeParmesan9MKopchenyy100'
+  | 'cheeseSverhtverdyyParmesanKopchenyy100'
+  | 'cheeseSverhtverdyyParmesanBrusok180'
+  | 'cheeseDankeParmesan9MBrusok180'
+  | 'cheeseDankeParmesan6MBrusok180'
+  | 'cheeseDankeParmesan3M180'
+  | 'cheeseDankeParmesan6MTermoupak180'
+  | 'cheeseMolochnyyMirParmesanDeLux12M250'
+  | 'cheeseMolochnyyMirPrezidentskiy250'
+  | 'cheeseMolochnyyMirParmesanDeLux9M250'
+  | 'cheeseMolochnyyMirGrodnenskayaVezhaGold250'
+  | 'cheeseMolochnyyMirKronesChernyyTryufel250'
+  | 'cheeseMolochnyyMirKronesBelyyTryufel250'
+  | 'cheeseDankeParmesan9MBumUp180'
+  | 'cheeseDankeParmesan6MBumUp180'
+  | 'cheeseMolochnyyMirGorodenPazhitnik250'
+  | 'cheeseMolochnyyMirGorodenKlyukva250'
+  | 'cheeseMolochnyyMirGoroden250'
+  | 'cheeseBabushkinaKrynkaBeatrisGriby200'
+  | 'cheeseBabushkinaKrynkaChevre200'
+  | 'cheeseBabushkinaKrynkaParmizanoDeLux200'
+  | 'cheeseBabushkinaKrynkaGraviieraPaprika200'
   | 'cheeseMyagkiyPresidentRoyalBleu125'
   | 'cheeseGalbaniBlueCheese125'
   | 'cheeseMozerBlueCheese100'
@@ -4580,6 +4606,188 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-weighted-brest-litovsk-savier-mezan-vyderzhannyy.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseAlherdDzhyugasKolotyy45150: {
+    name: 'Сыр Альгерд Джюгас колотый 45% 150г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-alherd-dzhyugas-kolotyy-45-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseAlherdParmesanClassicKolotyy45150: {
+    name: 'Сыр Альгерд Пармезан Классический 45% (выдержанный 6 мес) колотый 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-alherd-parmesan-classic-kolotyy-45-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseAlherdGojusVyderzhKopchenyy45150: {
+    name: 'Сыр Альгерд GOJUS выдерж 45% копченый 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-alherd-gojus-vyderzh-kopchenyy-45-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeSverhtverdyyParmesan6M100: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 6мес) 100 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-sverhtverdyy-parmesan-6m-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan9MKopchenyy100: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 9 мес) копченый 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-9m-kopchenyy-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseSverhtverdyyParmesanKopchenyy100: {
+    name: 'Сыр сверхтвердый ПАРМЕЗАН 40% копченый 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sverhtverdyy-parmesan-kopchenyy-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseSverhtverdyyParmesanBrusok180: {
+    name: 'Сыр сверхтвердый ПАРМЕЗАН 40% брусок 180 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sverhtverdyy-parmesan-brusok-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan9MBrusok180: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 9 мес) брусок 180 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-9m-brusok-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan6MBrusok180: {
+    name: 'Сыр сверхтвердый DANKE Пармезан (срок созр. 6 мес) 40% брусок 180 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-6m-brusok-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan3M180: {
+    name: 'Сыр DANKE Пармезан 40% (срок созр 3 мес) 180 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-3m-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan6MTermoupak180: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 6 мес) брусок 180 г термоупак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-6m-termoupak-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirParmesanDeLux12M250: {
+    name: 'Сыр Молочный мир Пармезан де Люкс выдержанный 12 месяцев 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-parmesan-de-lux-12m-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirPrezidentskiy250: {
+    name: 'Сыр Молочный мир Президентский 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-prezidentskiy-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirParmesanDeLux9M250: {
+    name: 'Сыр Молочный мир Пармезан де люкс 45% (9мес) 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-parmesan-de-lux-9m-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirGrodnenskayaVezhaGold250: {
+    name: 'Сыр Молочный мир Гродненская Вежа Gold 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-grodnenskaya-vezha-gold-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirKronesChernyyTryufel250: {
+    name: 'Сыр Молочный мир Кронес с черным трюфелем 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-krones-chernyy-tryufel-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirKronesBelyyTryufel250: {
+    name: 'Сыр Молочный мир Кронес с белым трюфелем 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-krones-belyy-tryufel-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan9MBumUp180: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 9 мес) 180 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-9m-bum-up-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDankeParmesan6MBumUp180: {
+    name: 'Сыр сверхтвердый DANKE Пармезан 40% (срок созр 6 мес) 180 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-danke-parmesan-6m-bum-up-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirGorodenPazhitnik250: {
+    name: 'Сыр Молочный мир Городенъ с пажитником 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-goroden-pazhitnik-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirGorodenKlyukva250: {
+    name: 'Сыр Молочный мир Городень с клюквой 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-goroden-klyukva-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMolochnyyMirGoroden250: {
+    name: 'Сыр Молочный мир Городень 45% 250 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-molochnyy-mir-goroden-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseBabushkinaKrynkaBeatrisGriby200: {
+    name: 'Сыр ТМ"Бабушкина крынка" Беатрис с ароматом грибов 45% фас 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krynka-beatris-griby-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseBabushkinaKrynkaChevre200: {
+    name: 'Сыр ТМ"Бабушкина крынка" Chevre (шевр) с добавлением козьего молока 45% фас 200',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krynka-chevre-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseBabushkinaKrynkaParmizanoDeLux200: {
+    name: 'Сыр ТМ"Бабушкина крынка" Пармизано де Люкс 45% фас 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krynka-parmizano-de-lux-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseBabushkinaKrynkaGraviieraPaprika200: {
+    name: 'Сыр ТМ"Бабушкина крынка" Гравиера с паприкой 45% фас 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-babushkina-krynka-graviiera-paprika-200g.webp',
     source: 'Фото пользователя',
   },
   cheeseMyagkiyPresidentRoyalBleu125: {
