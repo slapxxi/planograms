@@ -610,6 +610,17 @@ export type ProductImageKey =
   | 'cheeseBabushkinaKrynkaChevre200'
   | 'cheeseBabushkinaKrynkaParmizanoDeLux200'
   | 'cheeseBabushkinaKrynkaGraviieraPaprika200'
+  | 'cheesePlavlenyyPresidentSyrnayaKollektsiya140'
+  | 'cheesePlavlenyyPresidentKlassicheskayaKollektsiya140'
+  | 'cheesePlavlenyyPresidentSlivochnyy140'
+  | 'cheesePlavlenyyCreamburgChetyreSyra130'
+  | 'cheesePlavlenyyCreamburgSlivochnyy130'
+  | 'cheesePlavlenyyHochlandAssortiSiyanie140'
+  | 'cheesePlavlenyyHochlandAssortiSlivochnyyBekon140'
+  | 'cheesePlavlenyyHochlandSlivochnyy140'
+  | 'cheesePlavlenyyHochlandAssortiSGribami140'
+  | 'cheesePlavlenyyHochlandAssortiZheltoe140'
+  | 'cheesePlavlenyyHochlandAssortiMyasnoe140'
   | 'cheeseMyagkiyPresidentRoyalBleu125'
   | 'cheeseGalbaniBlueCheese125'
   | 'cheeseMozerBlueCheese100'
@@ -4788,6 +4799,83 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-babushkina-krynka-graviiera-paprika-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentSyrnayaKollektsiya140: {
+    name: 'Сыр плавленый President Сырная Коллекция 45% 140 г сегмент',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-syrnaya-kollektsiya-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentKlassicheskayaKollektsiya140: {
+    name: 'Сыр плавленый President Классическая Коллекция 45% 140 г сегмент',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-klassicheskaya-kollektsiya-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentSlivochnyy140: {
+    name: 'Сыр плавленый President сливочный 45% 140 г сегмент',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-slivochnyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyCreamburgChetyreSyra130: {
+    name: 'Сыр плавленый CREAMBURG Четыре Сыра 45% сегмент 130 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-creamburg-chetyre-syra-130g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyCreamburgSlivochnyy130: {
+    name: 'Сыр плавленый CREAMBURG Сливочный 35% сегмент 130 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-creamburg-slivochnyy-130g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiSiyanie140: {
+    name: 'Сыр плавленый Hochland Ассорти сияние сливочный с ветчиной и грибами 50% сегмент',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-siyanie-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiSlivochnyyBekon140: {
+    name: 'Сыр плавленый Hochland Ассорти сливочный, бекон,томат и зелень, с ветчиной сегм',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-slivochnyy-bekon-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandSlivochnyy140: {
+    name: 'Сыр плавленый Hochland сливочный 50% сегмент 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-slivochnyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiSGribami140: {
+    name: 'Сыр плавленый Hochland Ассорти с грибами 50% сегмент 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-s-gribami-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiZheltoe140: {
+    name: 'Сыр плавленый Hochland Ассорти желтое 50% сегмент 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-zheltoe-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiMyasnoe140: {
+    name: 'Сыр плавленый Hochland Ассорти мясное 50% сегмент 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-myasnoe-140g.webp',
     source: 'Фото пользователя',
   },
   cheeseMyagkiyPresidentRoyalBleu125: {
