@@ -68,7 +68,8 @@ export type ProductImageKey =
   | 'milkParmalatProteinBezlaktoznoe1805'
   | 'slivkiRogachevPitievyeBezlaktoznye1102'
   | 'syrokTvorozhnyyActiveProtein580'
-  | 'syrokTvorozhnyyGlazBezSakhara1845Babushkina'
+  | 'syrokGlazirBabushkinaKrynkaChernikaBezSakhara1845'
+  | 'syrokGlazirBabushkinaKrynkaKakaoBezSakhara1845'
   | 'syrokGlazirovannyyMinskayaMarkaBezSakhara45'
   | 'yogurtExponentaGreekObezzhirennyyBezSakhara150'
   | 'exponentaHighPro160'
@@ -551,7 +552,10 @@ export type ProductImageKey =
   | 'cheeseOckapKPivuKopch50'
   | 'cheesePolutverdyyDzhiliGlubokskiyKPivuKopch100'
   | 'cheeseMyagkiySupremeSBelPlus125'
+  | 'cheeseMyagkiyMonbriSlivochnyyBelPles125'
+  | 'cheeseMyagkiyGrandPlaisirCamembertBelPles125'
   | 'creamCheesePleasureBlueMold70'
+  | 'creamCheesePleasureBleuBlueMoldAlmond70'
   | 'creamCheeseDorbluSlicedSmetana80'
   | 'cheeseNaturaSelectionBlueCheese100'
   | 'cheeseMyagkiyPresidentRoyalBleu125'
@@ -1011,11 +1015,18 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/syrok-tvorozhnyy-active-protein-5-80g.webp',
     source: 'Фото пользователя',
   },
-  syrokTvorozhnyyGlazBezSakhara1845Babushkina: {
-    name: 'Сырок творожный глаз без сахара 18% 45г Бабушкина',
+  syrokGlazirBabushkinaKrynkaChernikaBezSakhara1845: {
+    name: 'Сырок глазир ТМ"Бабушкина крынка" черника б сах 18% 45г флоу-пак',
     src:
       import.meta.env.BASE_URL +
-      'products/syrok-tvorozhnyy-glaz-bez-sakhara-18-45g-babushkina.webp',
+      'products/syrok-glazir-babushkina-krynka-chernika-bez-sakhara-18-45g-flow-pack.webp',
+    source: 'Фото пользователя',
+  },
+  syrokGlazirBabushkinaKrynkaKakaoBezSakhara1845: {
+    name: 'Сырок глазир ТМ"Бабушкина крынка" б сах какао 18% 45 г флоу-пак',
+    src:
+      import.meta.env.BASE_URL +
+      'products/syrok-glazir-babushkina-krynka-kakao-bez-sakhara-18-45g-flow-pack.webp',
     source: 'Фото пользователя',
   },
   syrokGlazirovannyyMinskayaMarkaBezSakhara45: {
@@ -4321,6 +4332,20 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
   },
+  cheeseMyagkiyMonbriSlivochnyyBelPles125: {
+    name: 'Сыр мягкий МОНБРИ сливочный с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-monbri-slivochnyy-bel-ples-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyGrandPlaisirCamembertBelPles125: {
+    name: 'Сыр мягкий Grand Plaisir Камамбер с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-grand-plaisir-camembert-bel-ples-125g.webp',
+    source: 'Фото пользователя',
+  },
   creamCheesePleasureBlueMold70: {
     name: 'Крем-сыр Cheese Pleasure с голубой плесенью 70 г полим уп',
     src:
@@ -4328,6 +4353,13 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/cream-cheese-pleasure-blue-mold-70g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  creamCheesePleasureBleuBlueMoldAlmond70: {
+    name: 'Крем-сыр Cheese Pleasure Блю с голубой плесенью и миндалем 70 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cream-cheese-pleasure-bleu-blue-mold-almond-70g.webp',
+    source: 'Фото пользователя',
   },
   creamCheeseDorbluSlicedSmetana80: {
     name: 'Крем-сыр Слайс-сметан. 1908 DORBLU а ля сметан с голубой плесенью 55% 80 г пл ст',

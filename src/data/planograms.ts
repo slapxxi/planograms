@@ -2176,11 +2176,14 @@ export const groups: Group[] = [
             images: ['syrokTvorozhnyyActiveProtein580'],
           },
           {
-            name: 'Сырок глазир ТМ"Бабушкина крынка" черника бісах 18% 45 г флоу-пак / Сырок глазир ТМ"Бабушкина крынка" бісах какао 18% 45 г флоу-пак',
+            name: 'Сырок глазир ТМ"Бабушкина крынка" черника б сах 18% 45г флоу-пак / Сырок глазир ТМ"Бабушкина крынка" б сах какао 18% 45 г флоу-пак',
             faces: 1,
             faceSpan: 0.75,
             height: 2,
-            images: ['syrokTvorozhnyyGlazBezSakhara1845Babushkina'],
+            images: [
+              'syrokGlazirBabushkinaKrynkaChernikaBezSakhara1845',
+              'syrokGlazirBabushkinaKrynkaKakaoBezSakhara1845',
+            ],
           },
           {
             name: 'Сырок глазированный Минская марка без сахара 45 г',
@@ -3494,9 +3497,10 @@ export const groups: Group[] = [
             images: ['creamCheesePleasureBlueMold70'],
           },
           {
-            name: 'Крем-сыр Chasse Piese Без с пустой плесенью и моккадой 70 г полим уп',
+            name: 'Крем-сыр Cheese Pleasure Блю с голубой плесенью и миндалем 70 г пл ст',
             faces: 1,
             faceSpan: 0.975,
+            images: ['creamCheesePleasureBleuBlueMoldAlmond70'],
           },
           {
             name: 'Крем-сыр Слайс-сметан. 1908 DORBLU а ля сметан с голубой плесенью 55% 80 г пл ст',
@@ -3545,21 +3549,23 @@ export const groups: Group[] = [
       {
         products: [
           {
-            name: 'Сыр мягкий МОМБРИ сливочный с бел плес 50% 125 г булмул',
+            name: 'Сыр мягкий МОНБРИ сливочный с бел плес 50% 125 г бум уп',
+            faces: 1,
+            images: ['cheeseMyagkiyMonbriSlivochnyyBelPles125'],
+          },
+          {
+            name: 'Сыр мягкий МОНБРИ с пажитником с бел плес 50% 125 г булмул',
             faces: 1,
           },
           {
-            name: 'Сыр мягкий МОМБРИ с пажитником с бел плес 50% 125 г булмул',
+            name: 'Сыр мягкий МОНБРИ с пажитником с бел плес 50% 125 г булмул',
             faces: 1,
           },
           {
-            name: 'Сыр мягкий МОМБРИ с пажитником с бел плес 50% 125 г булмул',
-            faces: 1,
-          },
-          {
-            name: 'Сыр мягкий Grand Plaisir Камамбер с бел плес 50% 125 г булмул',
+            name: 'Сыр мягкий Grand Plaisir Камамбер с бел плес 50% 125 г бум уп',
             faces: 1,
             faceSpan: 1.3125,
+            images: ['cheeseMyagkiyGrandPlaisirCamembertBelPles125'],
           },
           {
             name: 'Сыр мягкий Grand Plaisir Бри с бел плес 50% 125 г булмул',
@@ -3643,6 +3649,17 @@ export const groups: Group[] = [
             faces: 1,
             faceSpan: 3.125,
             height: 3,
+          },
+          {
+            name: 'Сыры весовые с голубой и белой плесенью (п-ки Лакталис, ММ3-1, Шедевры вкуса) / Сыры весовые выдержанные (пармезан, маасдам и др)',
+            faces: 1,
+            faceSpan: 3.75,
+            height: 2,
+          },
+          {
+            name: 'Сыры весовые Брест-Литовск (Савъер, Мезан, Выдержанный)',
+            faces: 1,
+            faceSpan: 2.5,
           },
         ],
       },
@@ -3785,6 +3802,25 @@ export const groups: Group[] = [
             name: 'Сыр ТМ"Бабушкина крынка" Гравьера с паприкой 45% фас 200 г полим уп',
             faces: 1,
             faceSpan: 0.8125,
+          },
+        ],
+      },
+      {
+        products: [
+          {
+            name: 'Сыры весовые Брест-литовск (Маасдам, Гранд, Тильзиттер)',
+            faces: 1,
+            faceSpan: 3.75,
+          },
+          {
+            name: 'Сыры весовые Брест-Литовск (Классический, Сливочный, Полесский, Швейцарский)',
+            faces: 1,
+            faceSpan: 6.25,
+          },
+          {
+            name: 'Сыры весовые прочи поставщиков РБ включая местных',
+            faces: 1,
+            faceSpan: 5.625,
           },
         ],
       },
@@ -3931,6 +3967,12 @@ export const groups: Group[] = [
       },
       {
         products: [
+          {
+            name: 'Сыр вес мягкий творожный Слуцкий СК / Сыр весовой Сулугуни Савушкин продукт',
+            faces: 1,
+            faceSpan: 1.875,
+            height: 2,
+          },
           {
             name: 'Сыр полутвердый Bonfesto Сулугуни 40% 200 г пленка / Сыр полутвердый Bonfesto Моцарелла Пицца 40% 250 г полим уп / Сыр полутвердый Bonfesto Моцарелла Пицца 40% 370 г пленка',
             faces: 1,
