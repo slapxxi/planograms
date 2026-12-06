@@ -8,6 +8,29 @@ export type GroupViewOption = {
   icon: ReactNode
 }
 
+export const selectionIcon = createElement(
+  'svg',
+  {
+    'aria-hidden': true,
+    className: 'size-4',
+    fill: 'none',
+    stroke: 'currentColor',
+    strokeLinecap: 'round',
+    strokeLinejoin: 'round',
+    strokeWidth: '1.6',
+    viewBox: '0 0 24 24',
+  },
+  createElement('rect', {
+    height: '17',
+    rx: '2',
+    strokeDasharray: '3 2',
+    width: '17',
+    x: '3.5',
+    y: '3.5',
+  }),
+  createElement('path', { d: 'm8 12 2.5 2.5L16 8.5' }),
+)
+
 export const resetSelectionIcon = createElement(
   'svg',
   {

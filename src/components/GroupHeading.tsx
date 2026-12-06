@@ -1,5 +1,9 @@
 import type { CSSProperties } from 'react'
-import { resetSelectionIcon, views } from '~/components/GroupHeading.config'
+import {
+  resetSelectionIcon,
+  selectionIcon,
+  views,
+} from '~/components/GroupHeading.config'
 import type { Group } from '~/data/planograms'
 import { groupStyle } from '~/data/planograms'
 import type { GroupView } from '~/lib/planogram'
@@ -90,8 +94,13 @@ let GroupHeading = (props: Props) => {
       </div>
       {selectionCount > 0 ? (
         <>
-          <span className="ml-auto text-[13px] text-(--muted-text)">
-            Выделено вручную: {selectionCount}
+          <span
+            aria-label={`Выделено вручную: ${selectionCount}`}
+            className="ml-auto flex items-center gap-1 text-[13px] text-(--muted-text)"
+            title={`Выделено вручную: ${selectionCount}`}
+          >
+            {selectionIcon}
+            <span>{selectionCount}</span>
           </span>
           <button
             aria-label={`Сбросить выделение: ${group.title}`}

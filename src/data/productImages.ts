@@ -553,11 +553,37 @@ export type ProductImageKey =
   | 'cheesePolutverdyyDzhiliGlubokskiyKPivuKopch100'
   | 'cheeseMyagkiySupremeSBelPlus125'
   | 'cheeseMyagkiyMonbriSlivochnyyBelPles125'
+  | 'cheeseMyagkiyMonbriPazhitnikBelPles125'
   | 'cheeseMyagkiyGrandPlaisirCamembertBelPles125'
+  | 'cheeseMyagkiyGrandPlaisirBrieBelPles125'
+  | 'cheeseMyagkiyVitalatCamembert45125'
+  | 'cheeseMyagkiyVitalatBrie60125'
+  | 'cheeseMyagkiyPresidentCamembert45125'
+  | 'cheeseMyagkiyPresidentPetitBrie60125'
+  | 'cheeseMyagkiyDankeCamembert50125'
+  | 'cheeseMyagkiyDankeCamembertTruffle50100'
+  | 'cheeseMyagkiyBergerCamembert50125'
+  | 'cheeseMyagkiyTemplierCamembertWhiteMold50125'
   | 'creamCheesePleasureBlueMold70'
   | 'creamCheesePleasureBleuBlueMoldAlmond70'
   | 'creamCheeseDorbluSlicedSmetana80'
   | 'cheeseNaturaSelectionBlueCheese100'
+  | 'cheeseNaturaSelectionBrieTruffle50100'
+  | 'cheeseMyagkiyPresidentBrie60200'
+  | 'cheesePresidentSnackALaFrancaise60170'
+  | 'cheeseMyagkiyDankeBrie50125'
+  | 'cheeseDorbluBlueMold100'
+  | 'cheeseVurdInsterburgClassicBlueMold100'
+  | 'cheeseNaturaSelectionBrie60125'
+  | 'cheeseNaturaSelectionCamembert50125'
+  | 'cheeseWhiteCheeseZhukovkaBrie60125'
+  | 'cheeseWhiteCheeseZhukovkaCamembertBeliy50125'
+  | 'cheeseWhiteCheeseZhukovkaCamembertGrill50125'
+  | 'cheesePlateVkusnyyStandartSkazochnyyVoyazh185'
+  | 'cheesePlateVkusnyyStandartN7185'
+  | 'cheeseWeightedBlueWhiteMold'
+  | 'cheeseWeightedAged'
+  | 'cheeseWeightedBrestLitovskSavierMezanVyderzhannyy'
   | 'cheeseMyagkiyPresidentRoyalBleu125'
   | 'cheeseGalbaniBlueCheese125'
   | 'cheeseMozerBlueCheese100'
@@ -4346,6 +4372,76 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/cheese-myagkiy-grand-plaisir-camembert-bel-ples-125g.webp',
     source: 'Фото пользователя',
   },
+  cheeseMyagkiyMonbriPazhitnikBelPles125: {
+    name: 'Сыр мягкий МОНБРИ с пажитником с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-monbri-pazhitnik-bel-ples-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyGrandPlaisirBrieBelPles125: {
+    name: 'Сыр мягкий Grand Plaisir Бри с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-grand-plaisir-brie-bel-ples-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyVitalatCamembert45125: {
+    name: 'Сыр мягкий VITALAT Камамбер 45% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-vitalat-camembert-45-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyVitalatBrie60125: {
+    name: 'Сыр мягкий VITALAT Бри 60% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-vitalat-brie-60-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyPresidentCamembert45125: {
+    name: 'Сыр мягкий President Камамбер с бел плес 45% брусок 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-president-camembert-45-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyPresidentPetitBrie60125: {
+    name: 'Сыр мягкий President Petit Brie с бел плес 60% брусок 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-president-petit-brie-60-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyDankeCamembert50125: {
+    name: 'Сыр мягкий DANKE Камамбер с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-danke-camembert-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyDankeCamembertTruffle50100: {
+    name: 'Сыр мягкий DANKE Камамбер с трюфелем с бел плес 50% 100 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-danke-camembert-truffle-50-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyBergerCamembert50125: {
+    name: 'Сыр мягкий BERGER Camembert с бел плес 50% 125 г картбул',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-berger-camembert-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyTemplierCamembertWhiteMold50125: {
+    name: 'Сыр мягкий TEMPLIER Камамбер с белой плесенью 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-templier-camembert-white-mold-50-125g.webp',
+    source: 'Фото пользователя',
+  },
   creamCheesePleasureBlueMold70: {
     name: 'Крем-сыр Cheese Pleasure с голубой плесенью 70 г полим уп',
     src:
@@ -4376,6 +4472,115 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
       'products/cheese-natura-selection-blue-cheese-100g.webp',
     source:
       'https://green-dostavka.by/catalog/molochnye-produkty-syr-yajca/syry/syry-sychuzhnye-tverdye-polutverdye',
+  },
+  cheeseNaturaSelectionBrieTruffle50100: {
+    name: 'Сыр NATURA SELECTION Бри с бел плес с трюфелем 50% 100 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-natura-selection-brie-truffle-50-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyPresidentBrie60200: {
+    name: 'Сыр President Бри с бел плес 60% 200 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-president-brie-60-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePresidentSnackALaFrancaise60170: {
+    name: 'Сыр President Снэк а ля франсез с бел плес 60% 170 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-president-snack-a-la-francaise-60-170g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyDankeBrie50125: {
+    name: 'Сыр мягкий DANKE Бри с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-danke-brie-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseDorbluBlueMold100: {
+    name: 'Сыр ДОРБЛЮ с голубой плесенью 50% 100 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-dorblu-blue-mold-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVurdInsterburgClassicBlueMold100: {
+    name: 'Сыр ВЮРД Инстербург Классический с голубой благородной плесенью 50% 100 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vurd-insterburg-classic-blue-mold-100g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseNaturaSelectionBrie60125: {
+    name: 'Сыр NATURA SELECTION Бри с бел плес 60% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-natura-selection-brie-60-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseNaturaSelectionCamembert50125: {
+    name: 'Сыр NATURA SELECTION Камамбер с бел плес 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-natura-selection-camembert-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWhiteCheeseZhukovkaBrie60125: {
+    name: 'Сыр White Cheese from Zhukovka Бри Белый сыр из Жуковки 60% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-white-cheese-zhukovka-brie-60-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWhiteCheeseZhukovkaCamembertBeliy50125: {
+    name: 'Сыр White Cheese from Zhukovka Камамбер Белый сыр из Жуковки 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-white-cheese-zhukovka-camembert-beliy-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWhiteCheeseZhukovkaCamembertGrill50125: {
+    name: 'Сыр White Cheese from Zhukovka Камамбер с белой плесенью для гриля 50% 125 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-white-cheese-zhukovka-camembert-grill-50-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlateVkusnyyStandartSkazochnyyVoyazh185: {
+    name: 'Сырная тарелка Вкусный стандарт Для тебя Сказочный вояж 185 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plate-vkusnyy-standart-skazochnyy-voyazh-185g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlateVkusnyyStandartN7185: {
+    name: 'Сырная тарелка Вкусный стандарт Сырная тарелка N7 185 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plate-vkusnyy-standart-n7-185g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWeightedBlueWhiteMold: {
+    name: 'Сыры весовые с голубой и белой плесенью (п-ки Лакталис, ММ3-1, Шедевры вкуса)',
+    src:
+      import.meta.env.BASE_URL + 'products/cheese-weighted-blue-white-mold.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWeightedAged: {
+    name: 'Сыры весовые выдержанные (пармезан, маасдам и др)',
+    src: import.meta.env.BASE_URL + 'products/cheese-weighted-aged.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseWeightedBrestLitovskSavierMezanVyderzhannyy: {
+    name: 'Сыры весовые Брест-Литовск (Савъер, Мезан, Выдержанный)',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-weighted-brest-litovsk-savier-mezan-vyderzhannyy.webp',
+    source: 'Фото пользователя',
   },
   cheeseMyagkiyPresidentRoyalBleu125: {
     name: 'Сыр мягкий President Royal bleu с голубой плесенью 55% 125 г полим уп',
