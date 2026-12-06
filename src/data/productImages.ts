@@ -645,6 +645,34 @@ export type ProductImageKey =
   | 'pudingErmanHyperHighProteinKaramele'
   | 'pudingErmanHyperHighProteinVanil'
   | 'pudingErmanHyperHighProteinShokolad'
+  | 'cheeseVesovoySuluguniSavushkinProdukt'
+  | 'cheesePolutterdyyBonfestoSuluguni200'
+  | 'cheesePolutterdyyBonfestoMotsarellaPizza250'
+  | 'cheesePolutterdyyBonfestoMotsarellaPizza370'
+  | 'cheeseVesovoyHomeCheeseSuluguni1Kg'
+  | 'cheeseVesovoyHomeCheeseMotsarellaGold1Kg'
+  | 'cheeseVesovoyHomeCheeseLambriKlassicheskiy1Kg'
+  | 'cheeseVesovoyHomeCheeseLombreeLegkiy1Kg'
+  | 'cheeseVesovoyLandersSuluguni400'
+  | 'cheeseVesovoyLandersMotsarellaGold400'
+  | 'cheeseVesovoyLandersSuluguni200'
+  | 'cheesePolutterdyyVerkhniyLugSuluguni240'
+  | 'cheeseMyagkiyUdachnyyVyborAdygeyskiy1Kg'
+  | 'cheeseMyagkiyVerkhniyLugRikotta180'
+  | 'cheeseMyagkiyVerkhniyLugAdygeyskiyLegkiy310'
+  | 'cheeseMyagkiyGalbaniRikotta230'
+  | 'cheeseGalbaniStrachatella250'
+  | 'cheeseGalbaniBurrata200'
+  | 'cheeseGalbaniBurrataMini125'
+  | 'cheeseUmalatSuluguni120'
+  | 'cheeseUnagrandeMotsarellaProteinovyyBezLaktozy120'
+  | 'cheeseBondjornoMotsarella120'
+  | 'cheesePlavlenyyAlantal62Shokoladnyy140'
+  | 'cheesePlavlenyyAlantal60Slivochnyy140'
+  | 'cheesePlavlenyyAlantal65Kopchenyy140'
+  | 'cheeseSukhoyPostavyGorodokCheeseBallsKopchenayaPaprika'
+  | 'cheeseSukhoyPostavyGorodokCheeseBallsLukRepchatyy'
+  | 'cheeseSukhoyPostavyGorodokCheeseBallsChesnok'
 
 export type ProductImage = {
   name: string
@@ -5062,6 +5090,201 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/puding-erman-hyper-high-protein-shokolad.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoySuluguniSavushkinProdukt: {
+    name: 'Сыр весовой Сулугуни Савушкин продукт',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-suluguni-savushkin-produkt.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePolutterdyyBonfestoSuluguni200: {
+    name: 'Сыр полутвердый Bonfesto Сулугуни 40% 200 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-bonfesto-suluguni-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePolutterdyyBonfestoMotsarellaPizza250: {
+    name: 'Сыр полутвердый Bonfesto Моцарелла Пицца 40% 250 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-bonfesto-motsarella-pizza-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePolutterdyyBonfestoMotsarellaPizza370: {
+    name: 'Сыр полутвердый Bonfesto Моцарелла Пицца 40% 370 г пленка',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-bonfesto-motsarella-pizza-370g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyHomeCheeseSuluguni1Kg: {
+    name: 'Сыр Home Cheese Сулугуни 40% фас вес 1 кг',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-home-cheese-suluguni-1kg.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyHomeCheeseMotsarellaGold1Kg: {
+    name: 'Сыр Home Cheese Моцарелла Голд 40% фас вес 1 кг',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-home-cheese-motsarella-gold-1kg.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyHomeCheeseLambriKlassicheskiy1Kg: {
+    name: 'Сыр Home Cheese Ламбри классический 45% фас вес 1 кг в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-home-cheese-lambri-klassicheskiy-1kg.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyHomeCheeseLombreeLegkiy1Kg: {
+    name: 'Сыр Home Cheese Lombree легкий 30% фас вес 1 кг в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-home-cheese-lombree-legkiy-1kg.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyLandersSuluguni400: {
+    name: 'Сыр Landers Сулугуни 40% 400 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-landers-suluguni-400g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyLandersMotsarellaGold400: {
+    name: 'Сыр Landers Моцарелла Голд 40% 400 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-landers-motsarella-gold-400g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseVesovoyLandersSuluguni200: {
+    name: 'Сыр Landers Сулугуни 40% 200 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-vesovoy-landers-suluguni-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePolutterdyyVerkhniyLugSuluguni240: {
+    name: 'Сыр полутвердый Верхний луг Сулугуни 40% 240 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-polutterdyy-verkhniy-lug-suluguni-240g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyUdachnyyVyborAdygeyskiy1Kg: {
+    name: 'Сыр мягкий Удачный выбор Адыгейский 45% фас вес 1 кг в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-udachnyy-vybor-adygeyskiy-1kg.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyVerkhniyLugRikotta180: {
+    name: 'Сыр мягкий Верхний луг Рикотта 50% 180 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-verkhniy-lug-rikotta-180g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyVerkhniyLugAdygeyskiyLegkiy310: {
+    name: 'Сыр мягкий Верхний луг Адыгейский-легкий 12% 310 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-verkhniy-lug-adygeyskiy-legkiy-310g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseMyagkiyGalbaniRikotta230: {
+    name: 'Сыр мягкий Galbani РИКОТТА 34% 230 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-myagkiy-galbani-rikotta-230g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseGalbaniStrachatella250: {
+    name: 'Сыр Galbani Страчателла 52% 250 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-galbani-strachatella-250g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseGalbaniBurrata200: {
+    name: 'Сыр Galbani Буррата 50% 200 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-galbani-burrata-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseGalbaniBurrataMini125: {
+    name: 'Сыр Galbani Буррата Мини 50% 125 г пл ст',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-galbani-burrata-mini-125g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseUmalatSuluguni120: {
+    name: 'Сыр Умалат Сулугуни 45% 120 г полим уп',
+    src:
+      import.meta.env.BASE_URL + 'products/cheese-umalat-suluguni-120g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseUnagrandeMotsarellaProteinovyyBezLaktozy120: {
+    name: 'Сыр UNAGRANDE Моцарелла протеиновый без лактозы 35% 120 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-unagrande-motsarella-proteinovyy-bez-laktozy-120g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseBondjornoMotsarella120: {
+    name: 'Сыр Бонджорно Моцарелла 45% 120 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-bondjorno-motsarella-120g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyAlantal62Shokoladnyy140: {
+    name: 'Сыр плавленый Аланталь №62 шоколадный 40% батончик 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-alantal-62-shokoladnyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyAlantal60Slivochnyy140: {
+    name: 'Сыр плавленый Аланталь №60 сливочный 40% батончик 140 г бум уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-alantal-60-slivochnyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyAlantal65Kopchenyy140: {
+    name: 'Сыр плавленый Аланталь №65 копченый 40% батончик 140 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-alantal-65-kopchenyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseSukhoyPostavyGorodokCheeseBallsKopchenayaPaprika: {
+    name: 'Сыр сухой Поставы городок Сырные шарики Cheese balls с копченой паприкой солен',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sukhoy-postavy-gorodok-cheese-balls-kopchenaya-paprika.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseSukhoyPostavyGorodokCheeseBallsLukRepchatyy: {
+    name: 'Сыр сухой Поставы городок Сырные шарики Cheese balls с луком репчатым солен 43%',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sukhoy-postavy-gorodok-cheese-balls-luk-rechatyy.webp',
+    source: 'Фото пользователя',
+  },
+  cheeseSukhoyPostavyGorodokCheeseBallsChesnok: {
+    name: 'Сыр сухой Поставы городок Сырные шарики Cheese balls с чесноком солен 43% 75 г',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-sukhoy-postavy-gorodok-cheese-balls-chesnok.webp',
     source: 'Фото пользователя',
   },
 }
