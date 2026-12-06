@@ -12,6 +12,7 @@ import {
   useCellSizeState,
   useCollapsedGroupsState,
   useGroupViewsState,
+  useInitialCellReveal,
   useManualSelection,
   useRecentQueriesState,
   useSearchPreview,
@@ -32,6 +33,7 @@ import type { GroupView } from '~/lib/planogram'
 import type { SearchResult } from '~/lib/search'
 import {
   findResultByName,
+  findResultByNumber,
   MOBILE_SEARCH_MEDIA_QUERY,
   searchProducts,
 } from '~/lib/search'
@@ -51,7 +53,7 @@ let App = () => {
     reset: resetSubmission,
     set: setSubmission,
     submitted,
-  } = useSearchSubmission()
+  } = useSearchSubmission(Boolean(search.query.trim()))
   const [resultsVisible, setResultsVisible] = useState(false)
   const [collapsedGroups, setCollapsedGroups, setCollapsePreview] =
     useCollapsedGroupsState()
@@ -78,6 +80,20 @@ let App = () => {
   }
 
   const revealCell = useCellReveal({ collapsedGroups, expandGroup })
+
+  const initialRevealTarget =
+    (selectedNumber !== null
+      ? findResultByNumber(groups, selectedNumber)
+      : undefined) ??
+    results[0] ??
+    (manualSelectedNumbers.size > 0
+      ? findResultByNumber(groups, Math.min(...manualSelectedNumbers))
+      : undefined)
+
+  useInitialCellReveal({
+    revealCell,
+    target: initialRevealTarget,
+  })
 
   const {
     clearPreview,

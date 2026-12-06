@@ -1,9 +1,16 @@
-import { useEffect, useEffectEvent, useLayoutEffect, useRef } from 'react'
+import {
+  useEffect,
+  useEffectEvent,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react'
 import type { PointerEvent as ReactPointerEvent, RefObject } from 'react'
 import {
   createTooltipPositionUpdater,
   LONG_PRESS_MS,
   LONG_PRESS_MOVE_TOLERANCE,
+  TOOLTIP_FIT_LEVELS,
 } from '~/components/ProductTooltip.config'
 import type { TooltipPosition } from '~/components/ProductTooltip.config'
 import { DRAG_SCROLL_START } from '~/lib/constants'
@@ -38,15 +45,45 @@ export function useTooltipPosition(options: PositionOptions) {
       setPosition,
     )
 
+    const resizeObserver = new ResizeObserver(updatePosition)
+    if (triggerRef.current) resizeObserver.observe(triggerRef.current)
+    if (tooltipRef.current) resizeObserver.observe(tooltipRef.current)
+
     updatePosition()
     window.addEventListener('resize', updatePosition)
     window.visualViewport?.addEventListener('resize', updatePosition)
 
     return () => {
+      resizeObserver.disconnect()
       window.removeEventListener('resize', updatePosition)
       window.visualViewport?.removeEventListener('resize', updatePosition)
     }
   }, [open, imageCount, width, maxHeight, setPosition, tooltipRef, triggerRef])
+}
+
+type FitOptions = {
+  maxHeight?: number
+  open: boolean
+  tooltipRef: RefObject<HTMLDivElement | null>
+}
+
+export function useTooltipFit(options: FitOptions) {
+  const { maxHeight, open, tooltipRef } = options
+  const [level, setLevel] = useState(0)
+
+  useLayoutEffect(() => {
+    if (!open) {
+      setLevel(0)
+      return
+    }
+    const tooltip = tooltipRef.current
+    if (!tooltip || !maxHeight) return
+    if (level >= TOOLTIP_FIT_LEVELS.length - 1) return
+    if (tooltip.scrollHeight <= maxHeight) return
+    setLevel(level + 1)
+  }, [level, maxHeight, open, tooltipRef])
+
+  return level
 }
 
 type DismissOptions = {

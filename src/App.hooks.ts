@@ -39,8 +39,8 @@ export function useSearchState() {
   return [search, setSearch] as const
 }
 
-export function useSearchSubmission() {
-  const [submitted, setSubmitted] = useState(false)
+export function useSearchSubmission(initialSubmitted = false) {
+  const [submitted, setSubmitted] = useState(initialSubmitted)
   return {
     reset: () => setSubmitted(false),
     set: setSubmitted,
@@ -165,6 +165,26 @@ export function useCellReveal(options: CellRevealOptions) {
     pendingRef.current = { focusElement, number: result.number }
     expandGroup(result.groupId)
   }
+}
+
+type InitialCellRevealOptions = {
+  target: SearchResult | undefined
+  revealCell: (result: SearchResult, focus?: boolean) => void
+}
+
+export function useInitialCellReveal(options: InitialCellRevealOptions) {
+  const { target, revealCell } = options
+  const doneRef = useRef(false)
+  const targetRef = useRef(target)
+  const reveal = useEffectEvent((result: SearchResult) => {
+    revealCell(result, true)
+  })
+
+  useEffect(() => {
+    if (doneRef.current) return
+    doneRef.current = true
+    if (targetRef.current) reveal(targetRef.current)
+  }, [])
 }
 
 export function useStickySurface() {

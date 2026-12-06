@@ -19,6 +19,27 @@ function normalize(value: string) {
     .trim()
 }
 
+export function findResultByNumber(
+  groups: Group[],
+  number: number,
+): SearchResult | undefined {
+  for (const { group, shelves } of numberProducts(groups)) {
+    for (const shelf of shelves) {
+      for (const item of shelf.products) {
+        if (item.number === number) {
+          return {
+            number: item.number,
+            name: item.product.name,
+            groupId: group.id,
+            groupTitle: group.title,
+          }
+        }
+      }
+    }
+  }
+  return undefined
+}
+
 export function findResultByName(
   groups: Group[],
   name: string,

@@ -10,6 +10,35 @@ export type TooltipPosition = {
   maxHeight: number
 }
 
+export type TooltipFit = {
+  captionClass: string
+  imageClass: string
+  nameClass: string
+}
+
+export const TOOLTIP_FIT_LEVELS: readonly TooltipFit[] = [
+  {
+    nameClass: 'line-clamp-4',
+    captionClass: 'line-clamp-2',
+    imageClass: 'max-h-40',
+  },
+  {
+    nameClass: 'line-clamp-3',
+    captionClass: 'line-clamp-1',
+    imageClass: 'max-h-28',
+  },
+  {
+    nameClass: 'line-clamp-2',
+    captionClass: 'line-clamp-1',
+    imageClass: 'max-h-20',
+  },
+  {
+    nameClass: 'line-clamp-2',
+    captionClass: 'hidden',
+    imageClass: 'max-h-16',
+  },
+]
+
 type ViewportBounds = {
   left: number
   top: number

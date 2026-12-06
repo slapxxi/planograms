@@ -621,6 +621,20 @@ export type ProductImageKey =
   | 'cheesePlavlenyyHochlandAssortiSGribami140'
   | 'cheesePlavlenyyHochlandAssortiZheltoe140'
   | 'cheesePlavlenyyHochlandAssortiMyasnoe140'
+  | 'cheesePlavlenyyPresidentChizburger150'
+  | 'cheesePlavlenyyPresidentSlivochnyyLomtevoy150'
+  | 'cheesePlavlenyyPresidentMaasdam150'
+  | 'cheesePlavlenyyCreamburgChedder140'
+  | 'cheesePlavlenyyCreamburgChetyreSyra140'
+  | 'cheesePlavlenyyCreamburgSlivochnyy140'
+  | 'cheesePlavlenyyHochlandSendvich150'
+  | 'cheesePlavlenyyHochlandSVetchinoy150'
+  | 'cheesePlavlenyyHochlandAssortiLomtevoy150'
+  | 'cheesePlavlenyyHochlandChizburgerLomtevoy150'
+  | 'cheesePlavlenyyVitakoSVetchinoy130'
+  | 'cheesePlavlenyyVitakoSlivochnyy130'
+  | 'cheesePlavlenyyVitakoBurgerSlivochnyy200'
+  | 'cheesePlavlenyyBurgerChedder200'
   | 'cheeseMyagkiyPresidentRoyalBleu125'
   | 'cheeseGalbaniBlueCheese125'
   | 'cheeseMozerBlueCheese100'
@@ -4876,6 +4890,104 @@ export const productImages: Record<ProductImageKey, ProductImage> = {
     src:
       import.meta.env.BASE_URL +
       'products/cheese-plavlenyy-hochland-assorti-myasnoe-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentChizburger150: {
+    name: 'Сыр плавленый President Чизбургер 40% ломтевой 150 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-chizburger-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentSlivochnyyLomtevoy150: {
+    name: 'Сыр плавленый President сливочный 40% ломтевой 150 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-slivochnyy-lomtevoy-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyPresidentMaasdam150: {
+    name: 'Сыр плавленый President Маасдам 40% ломтевой 150 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-president-maasdam-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyCreamburgChedder140: {
+    name: 'Сыр плавленый CREAMBURG Чеддер 45% 140 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-creamburg-chedder-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyCreamburgChetyreSyra140: {
+    name: 'Сыр плавленый CREAMBURG Четыре Сыра 45% 140 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-creamburg-chetyre-syra-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyCreamburgSlivochnyy140: {
+    name: 'Сыр плавленый CREAMBURG Сливочный 45% 140 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-creamburg-slivochnyy-140g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandSendvich150: {
+    name: 'Сыр плавленый Hochland СЭНДВИЧ ломтевой 45% 150 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-sendvich-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandSVetchinoy150: {
+    name: 'Сыр плавленый Hochland С ВЕТЧИНОЙ ломтевой 45% 150 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-s-vetchinoy-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandAssortiLomtevoy150: {
+    name: 'Сыр плавленый Hochland ассорти ломтевой 45% 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-assorti-lomtevoy-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyHochlandChizburgerLomtevoy150: {
+    name: 'Сыр плавленый Hochland чизбургер 45% ломтевой 150 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-hochland-chizburger-lomtevoy-150g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyVitakoSVetchinoy130: {
+    name: 'Сыр плавленый Витако с ветчиной 45% ломтики 130 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-vitako-s-vetchinoy-130g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyVitakoSlivochnyy130: {
+    name: 'Сыр плавленый Витако Сливочный 45% ломтики 130 г полим уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-vitako-slivochnyy-130g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyVitakoBurgerSlivochnyy200: {
+    name: 'Сыр плавленый Витако Burger сливочный 45% 200 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-vitako-burger-slivochnyy-200g.webp',
+    source: 'Фото пользователя',
+  },
+  cheesePlavlenyyBurgerChedder200: {
+    name: 'Сыр плавленый BURGER Чеддер 45% 200 г в уп',
+    src:
+      import.meta.env.BASE_URL +
+      'products/cheese-plavlenyy-burger-chedder-200g.webp',
     source: 'Фото пользователя',
   },
   cheeseMyagkiyPresidentRoyalBleu125: {

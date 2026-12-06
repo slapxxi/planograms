@@ -10,12 +10,14 @@ import { createPortal } from 'react-dom'
 import {
   copyProductName,
   isDragScrollActive,
+  TOOLTIP_FIT_LEVELS,
   tooltipImages,
 } from '~/components/ProductTooltip.config'
 import type { TooltipPosition } from '~/components/ProductTooltip.config'
 import {
   useLongPress,
   useTooltipDismiss,
+  useTooltipFit,
   useTooltipPosition,
 } from '~/components/ProductTooltip.hooks'
 import type { Product } from '~/data/planograms'
@@ -50,6 +52,12 @@ let ProductTooltip = (props: Props) => {
   const tooltipId = useId()
 
   const images = tooltipImages(product)
+  const fitLevel = useTooltipFit({
+    maxHeight: position?.maxHeight,
+    open,
+    tooltipRef,
+  })
+  const fit = TOOLTIP_FIT_LEVELS[fitLevel] ?? TOOLTIP_FIT_LEVELS[0]
 
   useTooltipPosition({
     imageCount: images.length,
@@ -191,7 +199,10 @@ let ProductTooltip = (props: Props) => {
               visibility: position ? 'visible' : 'hidden',
             }}
           >
-            <p className="mb-2 text-xs font-medium leading-snug text-(--app-text)">
+            <p
+              className={`mb-2 text-xs font-medium leading-snug wrap-break-word text-(--app-text) ${fit.nameClass}`}
+              title={product.name}
+            >
               {product.name}
             </p>
             <p
@@ -208,11 +219,14 @@ let ProductTooltip = (props: Props) => {
                   >
                     <img
                       alt={image.name}
-                      className="max-h-40 w-full rounded-[2px] border border-[color:var(--border-subtle)] object-contain"
+                      className={`${fit.imageClass} w-full rounded-[2px] border border-[color:var(--border-subtle)] object-contain`}
                       draggable={false}
                       src={image.src}
                     />
-                    <figcaption className="text-center text-xs leading-snug text-(--muted-text)">
+                    <figcaption
+                      className={`text-center text-xs leading-snug wrap-break-word text-(--muted-text) ${fit.captionClass}`}
+                      title={image.name}
+                    >
                       {image.name}
                     </figcaption>
                   </figure>
